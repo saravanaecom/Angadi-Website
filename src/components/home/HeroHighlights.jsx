@@ -1,10 +1,10 @@
-import { Users, Cloud, Package, Smartphone, Headphones } from 'lucide-react'
+import { Award, Users, Cloud, Smartphone, Headphones } from 'lucide-react'
 import HeroPlatforms from './HeroPlatforms'
 
 const ITEMS = [
-  [Users, '10,000+', 'Happy Businesses', 'Trusted Across Tamil Nadu'],
+  [Award, '18+ Years', 'KASSAPOS Experience', 'Built into ANGADI'],
+  [Users, '10,000+', 'KASSAPOS Customers', 'Real Business Insights'],
   [Cloud, 'Cloud Offline &', 'Online Billing', 'Access Anywhere, Anytime'],
-  [Package, 'Advanced', 'Inventory Management', 'Complete Stock Control'],
   [Smartphone, 'Owner', 'Mobile App', 'Business in Your Pocket'],
   [Headphones, 'Dedicated', 'Tamil Support', 'Quick & Reliable Help'],
 ]

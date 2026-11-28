@@ -2,23 +2,23 @@
 .why-eyebrow { display: inline-block; margin-bottom: 10px; padding: 5px 14px; border-radius: 99px; font-size: 13px; font-weight: 700; letter-spacing: .3px; background: #e3f4ea; color: var(--green); border: 1px solid #c6e6d2; }
 
 /* Trust: dark green band, intro left and reason cards right */
-.why-t { padding: 56px 0; color: #fff; background: radial-gradient(700px 360px at 90% 0%, rgba(163, 230, 53, .18), transparent 60%), linear-gradient(110deg, #063b20, var(--green-dark) 55%, var(--green)); }
+.why-t { padding: 36px 0; color: #fff; background: radial-gradient(700px 360px at 90% 0%, rgba(163, 230, 53, .18), transparent 60%), linear-gradient(110deg, #063b20, var(--green-dark) 55%, var(--green)); }
 .why-t__in { display: grid; gap: 32px; align-items: center; }
 .why-t .why-eyebrow { background: rgba(163, 230, 53, .15); color: var(--lime); border-color: rgba(163, 230, 53, .4); }
 .why-t h2 { font-size: clamp(26px, 3.2vw, 38px); font-weight: 800; line-height: 1.15; letter-spacing: -.5px; }
 .why-t__lead { margin-top: 14px; font-size: 17px; color: rgba(255, 255, 255, .82); max-width: 520px; }
-.why-t__proof { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 0; margin-top: 24px; }
+.why-t__proof { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 0; margin-top: 18px; }
 .why-t__proof div { padding: 0 22px; border-left: 1px solid rgba(255, 255, 255, .2); }
 .why-t__proof div:first-child { padding-left: 0; border-left: 0; }
 .why-t__proof dt { font-size: clamp(24px, 2.6vw, 32px); font-weight: 800; color: var(--lime); line-height: 1.1; }
 .why-t__proof dd { margin: 4px 0 0; font-size: 13.5px; color: rgba(255, 255, 255, .8); }
-.why-t__btn { display: inline-flex; align-items: center; gap: 8px; margin-top: 28px; padding: 13px 24px; border-radius: 12px; font-weight: 700; color: #063b20; background: linear-gradient(100deg, var(--lime), #7cc520); box-shadow: 0 10px 22px rgba(124, 197, 32, .35); transition: transform .2s; }
+.why-t__btn { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; padding: 13px 24px; border-radius: 12px; font-weight: 700; color: #063b20; background: linear-gradient(100deg, var(--lime), #7cc520); box-shadow: 0 10px 22px rgba(124, 197, 32, .35); transition: transform .2s; }
 .why-t__btn:hover { transform: translateY(-2px); }
 .why-t__grid { display: grid; gap: 14px; }
-.why-t__grid li { padding: 20px; border-radius: 16px; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14); transition: background .2s, border-color .2s; }
+.why-t__grid li { padding: 16px; border-radius: 16px; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14); transition: background .2s, border-color .2s; }
 .why-t__grid li:hover { background: rgba(255, 255, 255, .11); border-color: rgba(163, 230, 53, .45); }
 .why-t__ic { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--lime); color: #063b20; }
-.why-t__grid h3 { margin-top: 14px; font-size: 17px; font-weight: 700; }
+.why-t__grid h3 { margin-top: 10px; font-size: 17px; font-weight: 700; }
 .why-t__grid p { margin-top: 6px; font-size: 14.5px; line-height: 1.55; color: rgba(255, 255, 255, .78); }
 
 /* Choose: white section, 12 feature cards with a Retail / B2B tag */
@@ -41,8 +41,8 @@
   .why-t__grid, .why-c__grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (min-width: 1024px) {
-  .why-t { padding: 80px 0; }
-  .why-t__in { grid-template-columns: .85fr 1.15fr; gap: 56px; }
+  .why-t { padding: 48px 0; }
+  .why-t__in { grid-template-columns: .85fr 1.15fr; gap: 36px; }
   .why-c__grid { grid-template-columns: repeat(4, 1fr); gap: 18px; }
 }
 @media (max-width: 639px) {

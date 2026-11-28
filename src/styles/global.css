@@ -661,11 +661,67 @@ img, svg { display: block; max-width: 100%; }
 }
 
 /* ---------- Floating call / WhatsApp ---------- */
-.float-contact { position: fixed; right: 16px; bottom: 16px; z-index: 60; display: flex; flex-direction: column; gap: 12px; }
-.float-contact__btn { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; color: #fff; box-shadow: 0 6px 18px rgba(0,0,0,.2); transition: transform .2s; }
-.float-contact__btn:hover { transform: scale(1.08); }
+.float-contact {
+  position: fixed; right: 16px; bottom: max(16px, env(safe-area-inset-bottom)); z-index: 60;
+  display: flex; align-items: flex-end; gap: 12px;
+}
+.float-contact__actions { display: flex; flex-direction: column; gap: 12px; }
+.float-contact__btn {
+  display: grid; place-items: center; width: 54px; height: 54px; padding: 0; border: 0; border-radius: 50%;
+  color: #fff; box-shadow: 0 6px 18px rgba(0,0,0,.2); cursor: pointer; touch-action: manipulation;
+  transition: transform .2s cubic-bezier(.16,1,.3,1), box-shadow .2s ease-out;
+}
+.float-contact__btn:active, .float-contact__send:active, .float-contact__close:active { transform: scale(.96); }
 .float-contact__btn--call { background: var(--green); }
-.float-contact__btn--wa { background: #25d366; }
+.float-contact__btn--wa { background: #18a94f; }
+.float-contact__panel {
+  width: min(340px, calc(100vw - 98px)); padding: 20px; border-radius: 18px; background: #fffef9;
+  box-shadow: 0 22px 55px rgba(6,59,32,.22), 0 2px 8px rgba(15,23,42,.12);
+  opacity: 0; visibility: hidden; transform: translateY(12px) scale(.98); transform-origin: right bottom;
+  transition: opacity .24s ease-out, transform .24s cubic-bezier(.16,1,.3,1), visibility .24s;
+}
+.float-contact.is-open .float-contact__panel { opacity: 1; visibility: visible; transform: translateY(0) scale(1); }
+.float-contact__panel-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.float-contact__eyebrow { display: block; margin-bottom: 3px; color: #147a3d; font: 800 10px 'Montserrat', var(--font); letter-spacing: .09em; }
+.float-contact__panel h2 { color: #123824; font-size: 19px; line-height: 1.2; letter-spacing: -.012em; text-wrap: balance; }
+.float-contact__close {
+  display: grid; flex: none; place-items: center; width: 40px; height: 40px; margin: -8px -8px 0 0; padding: 0;
+  border: 0; border-radius: 50%; background: #edf7f0; color: #165b35; cursor: pointer; touch-action: manipulation;
+  transition: transform .15s ease-in, background .2s ease-out;
+}
+.float-contact__panel label { display: block; margin-bottom: 6px; color: #173d28; font-size: 13px; font-weight: 700; }
+.float-contact__field {
+  display: flex; align-items: center; min-height: 48px; border-radius: 8px; background: #eef7f0;
+  box-shadow: inset 0 0 0 1px rgba(15,122,61,.18); overflow: hidden;
+}
+.float-contact__field:focus-within { box-shadow: inset 0 0 0 2px #168746, 0 0 0 3px rgba(22,135,70,.14); }
+.float-contact__field > span { padding: 0 10px 0 13px; color: #245f3b; font-size: 14px; font-weight: 700; }
+.float-contact__field input {
+  width: 100%; min-width: 0; height: 48px; padding: 0 12px 0 0; border: 0; outline: 0; background: transparent;
+  color: #102d1d; font: 600 16px var(--font); font-variant-numeric: tabular-nums;
+}
+.float-contact__field input::placeholder { color: #789184; font-weight: 500; }
+.float-contact__field input:disabled { cursor: wait; opacity: .7; }
+.float-contact__hint { margin: 6px 0 12px; color: #607568; font-size: 11.5px; }
+.float-contact__send {
+  display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 46px; padding: 10px 15px;
+  border: 0; border-radius: 12px; background: #147a3d; color: #fff; box-shadow: 0 8px 18px rgba(20,122,61,.22);
+  font: 700 14px var(--font); cursor: pointer; touch-action: manipulation;
+  transition: transform .15s ease-in, background .2s ease-out, box-shadow .2s ease-out;
+}
+.float-contact__send:disabled { cursor: wait; opacity: .72; }
+.float-contact__status { min-height: 18px; margin-top: 8px; color: #4e6657; font-size: 12px; line-height: 1.4; text-wrap: pretty; }
+.float-contact__status.is-error { color: #a12828; }
+.float-contact__status.is-success { color: #0f7137; font-weight: 700; }
+@media (hover: hover) {
+  .float-contact__btn:hover { transform: scale(1.06); box-shadow: 0 9px 24px rgba(0,0,0,.24); }
+  .float-contact__close:hover { background: #dcefe1; }
+  .float-contact__send:hover { background: #0f6632; box-shadow: 0 10px 22px rgba(20,122,61,.28); }
+}
+@media (max-width: 480px) {
+  .float-contact { left: 14px; right: 14px; justify-content: flex-end; }
+  .float-contact__panel { position: absolute; right: 0; bottom: 66px; width: min(340px, calc(100vw - 28px)); }
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
@@ -732,4 +788,29 @@ a.mega__item:hover .mega__ic { background: linear-gradient(135deg, #063b20, var(
 @media (max-width: 360px) {
   .hero .btn-row .btn--lg, .cta .btn-row .btn--lg { font-size: 13px; padding: 11px 4px; white-space: normal; }
   .hero .hero__points { font-size: 12.5px; gap: 8px 8px; }
+}
+
+/* Compact home content; retain the existing theme and carousel layout. */
+.hero__inner { gap: 28px; padding-top: 24px; padding-bottom: 18px; }
+.hero__title { margin: 12px 0; }
+.hero__text { margin-bottom: 16px; }
+.hero__points { margin-top: 12px; gap: 8px 20px; }
+.highlights { margin-bottom: 24px; }
+.highlights li { padding: 14px 12px; gap: 8px; min-width: 0; }
+@media (min-width: 1024px) {
+  .hero { min-height: 0; }
+  .hero__title { font-size: clamp(36px, 3.4vw, 52px); }
+  .hero__text { font-size: 17px; }
+  .hero__points { font-size: 14px; }
+}
+@media (max-width: 1023px) {
+  .hero__inner { padding-top: 14px; gap: 12px; }
+}
+@media (max-width: 639px) {
+  .highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .highlights li { flex-direction: column; border-bottom: 1px solid rgba(255, 255, 255, .12); }
+  .highlights li:last-child { grid-column: 1 / -1; flex-direction: row; border-bottom: 0; }
+  .highlights strong { font-size: 13px; }
+  .why-t__proof { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .why-t__proof div { padding: 0 10px; }
 }

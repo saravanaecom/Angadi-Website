@@ -3,9 +3,9 @@
 // export it at those two sizes with the same file names and nothing else needs to change.
 export const HERO_SLIDES = [
   {
-    pill: 'For Retail & Kirana Shops',
-    title: ['Retail Shop Billing.', 'Fast Bills,', 'Happy Customers.'],
-    text: 'Bill in seconds with barcode or quick item search, print neat receipts and track every rupee your shop earns.',
+    pill: 'Built on KASSAPOS Experience',
+    title: ['18 Years of Expertise.', 'Smarter Billing.', 'Meet ANGADI.'],
+    text: 'Built on 18 years of KASSAPOS experience and insights from its 10,000+ customers. Simple billing for your business.',
     points: ['Barcode & quick item search', 'Thermal & A4 bill print', 'Daily sales & profit report', 'Low stock alerts'],
     image: 'retail-shop-plan',
     alt: 'Retail shop owner billing a customer at the counter with Angadi billing software, barcode scanner and receipt printer',

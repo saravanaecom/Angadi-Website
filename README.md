@@ -24,6 +24,19 @@ src/
 
 ## Before going live
 
+### WhatsApp welcome message
+
+The floating WhatsApp button sends the `angadiwelcome` template through the server-side `/api/send-whatsapp` function. The handler uses the Vercel Node.js function format; deploy the repository root (not only `dist`) so the `api` directory is included.
+
+Set these server environment variables in the hosting dashboard:
+
+- `WHATSAPP_ACCESS_TOKEN` — a newly generated Meta WhatsApp Cloud API token. Never use a token in frontend code or commit it to Git.
+- `WHATSAPP_PHONE_NUMBER_ID` — the WhatsApp Cloud API phone-number ID.
+- `WHATSAPP_TEMPLATE_NAME` — optional; defaults to `angadiwelcome`.
+- `WHATSAPP_API_VERSION` — optional; defaults to `v25.0`.
+
+Copy `.env.example` only as a reference. Because the current site is otherwise static, a host without serverless functions must proxy `/api/send-whatsapp` to an equivalent private backend.
+
 - The pricing page includes a local-development-only payment preview (`npm run dev`). The success screen is a visual demo: it does not charge money, issue licences or send email. Production builds validate the form and show a contact message instead. Connect a payment backend with server-verified payments, server-owned plan amounts and licence-email delivery before enabling live checkout. Never show success solely from form submission or a URL parameter.
 
 - Change `SITE_URL` in `src/data/site.js` and the domain in `public/robots.txt` and `public/sitemap.xml` to your real domain.

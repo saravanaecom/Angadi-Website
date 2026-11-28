@@ -8,13 +8,13 @@ import '../../styles/why.css'
 
 // Figures already used elsewhere on the site
 const PROOF = [
-  ['17+', 'Years in billing'],
-  ['10,000+', 'Businesses'],
+  ['18+', 'KASSAPOS years'],
+  ['10,000+', 'KASSAPOS customers'],
   ['24×7', 'Tamil support'],
 ]
 
 const TRUST = [
-  [Award, '17+ Years in Billing', 'A team that has been setting up billing counters for Tamil Nadu shops for over 17 years.'],
+  [Award, '18+ Years of Experience', 'KASSAPOS billing expertise, brought into ANGADI.'],
   [CloudOff, 'Bills Even Without Internet', 'The counter keeps billing offline and syncs to the cloud once the line is back.'],
   [ShieldCheck, 'Your Data Stays Safe', 'Automatic cloud backup and user-wise rights, so only the owner can edit or delete.'],
   [Headphones, 'Help in Tamil', 'Call or WhatsApp our team in Tamil or English whenever your counter needs help.'],
@@ -43,10 +43,10 @@ export function WhyTrust() {
       <div className="container why-t__in">
         <div className="why-t__intro">
           <p className="why-eyebrow">Why Angadi</p>
-          <h2 id="why-trust-title">Why Businesses Trust Angadi Billing Software?</h2>
+          <h2 id="why-trust-title">Experience That Built ANGADI.</h2>
           <p className="why-t__lead">
-            Shop owners stay with Angadi because the counter never stops, the numbers are always right
-            and help is one call away, in the language they speak. Angadi.
+            18 years of KASSAPOS experience and feedback from its 10,000+ customers
+            shaped ANGADI. Practical billing tools for everyday business.
           </p>
           <dl className="why-t__proof">
             {PROOF.map(([num, label]) => (

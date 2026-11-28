@@ -129,7 +129,7 @@ export default function Header() {
 
         <p className="hdr__trust">
           <span className="hdr__trust-icon" aria-hidden="true">🏆</span>
-          <span><b>17+ YEARS</b> Trust &amp; Excellence</span>
+          <span><b>18+ YEARS</b> KASSAPOS Experience</span>
         </p>
 
         <div className="hdr__download">

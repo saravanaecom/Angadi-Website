@@ -1,7 +1,7 @@
 import { Star } from 'lucide-react'
 
 const STATS = [
-  ['10,000+', 'Happy Customers'],
+  ['10,000+', 'KASSAPOS Customers'],
   ['500+', 'Cities & Towns'],
   ['50+', 'Business Categories'],
   ['99%', 'Customer Satisfaction'],
