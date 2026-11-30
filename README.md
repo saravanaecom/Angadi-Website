@@ -37,6 +37,8 @@ Set these server environment variables in the hosting dashboard:
 
 Copy `.env.example` only as a reference. Because the current site is otherwise static, a host without serverless functions must proxy `/api/send-whatsapp` to an equivalent private backend.
 
+The floating form calls `POST /api/send-whatsapp` with `{ "mobile": "9080738372" }`. The server validates the number, prepends India's `91` country code, and sends the `angadiwelcome` template through Meta. A successful request returns `{ "sent": true }`; invalid input and upstream failures return a JSON `error` message. During `npm run dev`, Vite serves this endpoint through the same handler and reads the private settings from a local, ignored `.env` file.
+
 - The pricing page includes a local-development-only payment preview (`npm run dev`). The success screen is a visual demo: it does not charge money, issue licences or send email. Production builds validate the form and show a contact message instead. Connect a payment backend with server-verified payments, server-owned plan amounts and licence-email delivery before enabling live checkout. Never show success solely from form submission or a URL parameter.
 
 - Change `SITE_URL` in `src/data/site.js` and the domain in `public/robots.txt` and `public/sitemap.xml` to your real domain.

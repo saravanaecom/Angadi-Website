@@ -120,6 +120,7 @@ export default function Header() {
 
       <div className="hdr">
         <div className="topbar">
+          <p className="topbar__powered">Powered By <strong>KassaPOS Software Solutions</strong></p>
           <div className="topbar__follow">
             <span>Follow Us :</span>
             <SocialIcons />

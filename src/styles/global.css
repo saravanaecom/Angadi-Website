@@ -102,12 +102,14 @@ img, svg { display: block; max-width: 100%; }
 /* Top bar (white text) */
 .topbar {
   display: flex; align-items: center; gap: 26px; min-height: 44px; color: #fff; font-size: 14px;
-  /* "Follow Us" sits in the centre, clear of the side badges */
+  /* Attribution and social links stay centred, clear of the side badges. */
   justify-content: center; padding: 0 calc(var(--tab) + 20px);
 }
 /* gentle blink: opacity only, so it runs on the GPU and costs nothing for PageSpeed */
 @keyframes tag-blink { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
 .topbar__follow { display: flex; align-items: center; gap: 12px; font-weight: 500; }
+.topbar__powered { font-size: 13px; text-align: center; }
+.topbar__powered strong { color: var(--lime); font-weight: 700; }
 .social { display: flex; gap: 10px; }
 .social a { display: grid; place-items: center; width: 27px; height: 27px; border-radius: 50%; background: #fff; color: var(--green-dark); transition: background .2s; }
 .social a:hover { background: var(--lime); }

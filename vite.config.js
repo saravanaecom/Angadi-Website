@@ -1,8 +1,9 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import whatsappApiDevPlugin from './scripts/whatsappDevPlugin.mjs'
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), whatsappApiDevPlugin()],
   ssgOptions: {
     script: 'async',
     formatting: 'none',
