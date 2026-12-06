@@ -339,7 +339,10 @@
     ],
     "title": "Free Retail Billing Software for Shops – Online, Offline & Mobile App",
     "description": "Manage retail billing, sales and inventory with Angadi free retail billing software. Generate bills online, offline and through a mobile app. Explore plans.",
-    "heading": "Free Retail Billing Software for Shops and Retail Businesses"
+    "heading": "Free Retail Billing Software for Shops and Retail Businesses",
+    "heroImage": "/images/free-billing/free-retail-billing-software.png",
+    "heroWidth": 1536,
+    "heroHeight": 1024
   },
   {
     "slug": "free-gst-billing-software",
@@ -664,7 +667,10 @@
     ],
     "title": "Free GST Billing Software with Online, Offline & Mobile App",
     "description": "Get Angadi Free GST billing software for online, offline and mobile billing. Generate GST invoices, calculate taxes and manage sales and inventory with ease. Explore plans.",
-    "heading": "Lifetime Free GST Billing Software for Indian Businesses"
+    "heading": "Lifetime Free GST Billing Software for Indian Businesses",
+    "heroImage": "/images/free-billing/free-gst-billing-software.png",
+    "heroWidth": 1536,
+    "heroHeight": 1024
   },
   {
     "slug": "free-billing-software-for-pc",
@@ -740,7 +746,10 @@
     ],
     "title": "Free Billing Software for PC & Windows",
     "description": "Manage invoices, GST billing, inventory and sales with Angadi billing software for PC. Explore the lifetime-free option and affordable offline and online packages.",
-    "heading": "Free Billing Software for PC – Easy Desktop Billing Solution"
+    "heading": "Free Billing Software for PC – Easy Desktop Billing Solution",
+    "heroImage": "/images/free-billing/free-billing-software-for-pc.png",
+    "heroWidth": 1536,
+    "heroHeight": 1024
   },
   {
     "slug": "free-mobile-billing-software",
@@ -816,7 +825,10 @@
     ],
     "title": "Free Mobile Billing Software & Billing App",
     "description": "Manage business billing from your smartphone with Angadi mobile billing software. Explore supported mobile features and the affordable app package at ₹49 per month.",
-    "heading": "Free Mobile Billing Software for Shop Owners and Businesses"
+    "heading": "Free Mobile Billing Software for Shop Owners and Businesses",
+    "heroImage": "/images/free-billing/free-mobile-billing-software.png",
+    "heroWidth": 1536,
+    "heroHeight": 1024
   },
   {
     "slug": "free-billing-software-for-small-business",
@@ -967,6 +979,9 @@
     ],
     "title": "Free Billing Software for Small Business",
     "description": "Simplify invoicing, sales and inventory with Angadi free billing software for small businesses. Manage billing online, offline and through a mobile app. Explore plans.",
-    "heading": "Free Billing Software for Small Businesses in India"
+    "heading": "Free Billing Software for Small Businesses in India",
+    "heroImage": "/images/free-billing/free-billing-software-for-small-business.png",
+    "heroWidth": 1536,
+    "heroHeight": 1024
   }
 ]

@@ -2,7 +2,9 @@ import { Link } from 'react-router-dom'
 import { ArrowRight, Plus, ListChecks, Award, Store, Headphones } from 'lucide-react'
 import Seo from '../components/Seo'
 import StatStrip from '../components/StatStrip'
+import PricingCards from '../components/PricingCards'
 import { heroSrc, heroSrcSet } from '../data/heroSlides'
+import PAGE_IMAGES from '../data/products/pageImages.json'
 import { HARDWARE } from '../data/supermarketPage'
 import { productPath } from '../data/products/catalog'
 import { PHONE, PHONE_DISPLAY, PHONE_LINK, SITE_URL, WHATSAPP_LINK } from '../data/site'
@@ -39,11 +41,11 @@ function PhoneMock({ label, amount, foot, bars }) {
   )
 }
 
-function DeviceImage({ image, alt, eager }) {
+function DeviceImage({ image, src, alt, eager }) {
   return (
     <img
-      src={heroSrc(image, 1200)}
-      srcSet={heroSrcSet(image)}
+      src={src || heroSrc(image, 1200)}
+      srcSet={src ? undefined : heroSrcSet(image)}
       sizes={DEVICE_SIZES}
       width="1200"
       height="800"
@@ -90,6 +92,7 @@ function buildJsonLd(p, path, description, count) {
 
 // One template for every shop-type page under /products/<slug> (layout: hero, 3 feature groups, hardware, FAQ, CTA)
 export default function ProductPage({ product: p }) {
+  const pageImages = PAGE_IMAGES[p.slug]
   const path = productPath(p.slug)
   const count = p.groups.reduce((n, g) => n + g.items.length, 0)
   const stats = [
@@ -119,7 +122,7 @@ export default function ProductPage({ product: p }) {
             {p.showStats !== false && <StatStrip stats={stats} />}
           </div>
           <div className="pp-dev pp-dev--hero">
-            <div className="pp-lap"><DeviceImage image={p.hero.image} alt={p.hero.alt} eager /></div>
+            <div className="pp-lap"><DeviceImage image={p.hero.image} src={pageImages?.hero} alt={p.hero.alt} eager /></div>
             <i className="pp-lap__base" aria-hidden="true" />
             {p.showPhone !== false && <PhoneMock label="Live Sales" amount="₹1,24,800" foot="3 branches · synced" bars={[30, 55, 45, 70, 60, 85, 100]} />}
           </div>
@@ -132,12 +135,12 @@ export default function ProductPage({ product: p }) {
             <div className={`pp-dev${k === 1 ? ' pp-dev--mon' : ''}`}>
               {k === 1 ? (
                 <>
-                  <div className="pp-mon"><DeviceImage image={g.image} alt={g.alt} /></div>
+                  <div className="pp-mon"><DeviceImage image={g.image} src={pageImages?.groups[k]} alt={g.alt} /></div>
                   <i className="pp-mon__stand" aria-hidden="true" />
                 </>
               ) : (
                 <>
-                  <div className="pp-lap"><DeviceImage image={g.image} alt={g.alt} /></div>
+                  <div className="pp-lap"><DeviceImage image={g.image} src={pageImages?.groups[k]} alt={g.alt} /></div>
                   <i className="pp-lap__base" aria-hidden="true" />
                 </>
               )}
@@ -174,6 +177,8 @@ export default function ProductPage({ product: p }) {
           </ul>
         </div>
       </section>}
+
+      <PricingCards />
 
       <section className="pp-faq" aria-labelledby="faq-title">
         <div className="container">

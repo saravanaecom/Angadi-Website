@@ -1,9 +1,9 @@
+import { createMobileProduct } from './mobile'
 import { createBusinessProduct } from './business'
 import { Store, Truck, Package, Pill, Warehouse, Receipt, FileCheck, FileText, Cloud, Globe, Building2, TabletSmartphone, ChartLine, MapPin, ReceiptText, CloudCog, Smartphone } from 'lucide-react'
 import { RETAIL_PRODUCTS } from './retail'
 
-// Products menu tree. Items without their own page yet (ready: false) link to the contact page.
-const planned = (slug, short, icon, blurb) => ({ slug, short, icon, blurb, ready: false })
+// Product menu entries share the same routes as the overview cards.
 
 export const CATEGORIES = [
   { id: 'retail', title: 'Retail Software', icon: Store, items: RETAIL_PRODUCTS },
@@ -35,9 +35,9 @@ export const CATEGORIES = [
   {
     id: 'mobile', title: 'Mobile Billing Software', icon: Smartphone,
     items: [
-      planned('android-billing-app', 'Android Billing App', TabletSmartphone, 'Full billing on an Android phone or tablet.'),
-      planned('owner-mobile-app', 'Owner Mobile App', ChartLine, 'Live sales and stock on your phone.'),
-      planned('van-sales-billing-app', 'Van Sales Billing App', MapPin, 'Field billing and collections on the move.'),
+      createMobileProduct('android-billing-app', 'Android Billing App', TabletSmartphone, 'Full billing on an Android phone or tablet.'),
+      createMobileProduct('owner-mobile-app', 'Owner Mobile App', ChartLine, 'Live sales and stock on your phone.'),
+      createMobileProduct('van-sales-billing-app', 'Van Sales Billing App', MapPin, 'Field billing and collections on the move.'),
     ],
   },
 ]

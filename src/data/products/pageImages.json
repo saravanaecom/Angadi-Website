@@ -1,0 +1,82 @@
+{
+  "fmcg-distributor-billing-software": {
+    "groups": [
+      "/images/product-pages/fmcg-distributor-billing-software/hero-retailer-orders-billing-fmcg-distributor.webp",
+      "/images/product-pages/fmcg-distributor-billing-software/hero-distributor-van-stock-fmcg-distributor.webp",
+      "/images/product-pages/fmcg-distributor-billing-software/hero-collections-sales-review-fmcg-distributor.webp"
+    ],
+    "hero": "/images/product-pages/fmcg-distributor-billing-software/hero-fmcg-distributor.webp"
+  },
+  "footwear-billing-software": {
+    "groups": [
+      "/images/product-pages/footwear-billing-software/hero-billing-product-footwear-shop.webp",
+      "/images/product-pages/footwear-billing-software/hero-purchase-stock-footwear-shop.webp",
+      "/images/product-pages/footwear-billing-software/hero-report-utility-footwear-shop.webp"
+    ],
+    "hero": "/images/product-pages/footwear-billing-software/hero-footwear-shop.webp"
+  },
+  "garments-textile-billing-software": {
+    "groups": [
+      "/images/product-pages/garments-textile-billing-software/billing-product-garments-textiles.webp",
+      "/images/product-pages/garments-textile-billing-software/purchase-stock-garments-textiles.webp",
+      "/images/product-pages/garments-textile-billing-software/report-utility-garments-textiles.webp"
+    ],
+    "hero": "/images/product-pages/garments-textile-billing-software/hero-garments-textiles.webp"
+  },
+  "grocery-billing-software": {
+    "groups": [
+      "/images/product-pages/grocery-billing-software/hero-billing-product-grocery-shop.webp",
+      "/images/product-pages/grocery-billing-software/hero-purchase-stock-grocery-shop.webp",
+      "/images/product-pages/grocery-billing-software/hero-report-utility-grocery-shop.webp"
+    ],
+    "hero": "/images/product-pages/grocery-billing-software/hero-grocery-shop.webp"
+  },
+  "mobile-computer-shop-billing-software": {
+    "groups": [
+      "/images/product-pages/mobile-computer-shop-billing-software/billing-product-mobile-computer-shop.webp",
+      "/images/product-pages/mobile-computer-shop-billing-software/purchase-stock-mobile-computer-shop.webp",
+      "/images/product-pages/mobile-computer-shop-billing-software/report-utility-mobile-computer-shop.webp"
+    ],
+    "hero": "/images/product-pages/mobile-computer-shop-billing-software/hero-mobile-computer-shop.webp"
+  },
+  "retail-shop-billing-software": {
+    "groups": [
+      "/images/product-pages/retail-shop-billing-software/hero-billing-product-retail-shop.webp",
+      "/images/product-pages/retail-shop-billing-software/hero-purchase-stock-retail-shop.webp",
+      "/images/product-pages/retail-shop-billing-software/hero-report-utility-retail-shop.webp"
+    ],
+    "hero": "/images/product-pages/retail-shop-billing-software/hero-retail-shop.webp"
+  },
+  "spa-salon-billing-software": {
+    "groups": [
+      "/images/product-pages/spa-salon-billing-software/hero-billing-product-spa-salon.webp",
+      "/images/product-pages/spa-salon-billing-software/hero-purchase-stock-spa-salon.webp",
+      "/images/product-pages/spa-salon-billing-software/hero-report-utility-spa-salon.webp"
+    ],
+    "hero": "/images/product-pages/spa-salon-billing-software/hero-spa-salon.webp"
+  },
+  "vegetable-fruit-billing-software": {
+    "groups": [
+      "/images/product-pages/vegetable-fruit-billing-software/hero-billing-product-vegetable-fruits.webp",
+      "/images/product-pages/vegetable-fruit-billing-software/hero-purchase-stock-vegetable-fruits.webp",
+      "/images/product-pages/vegetable-fruit-billing-software/hero-report-utility-vegetable-fruits.webp"
+    ],
+    "hero": "/images/product-pages/vegetable-fruit-billing-software/hero-vegetable-fruits.webp"
+  },
+  "warehouse-inventory-software": {
+    "groups": [
+      "/images/product-pages/warehouse-inventory-software/goods-inward-item-records.webp",
+      "/images/product-pages/warehouse-inventory-software/rack-wise-stock-dispatch.webp",
+      "/images/product-pages/warehouse-inventory-software/inventory-review-planning.webp"
+    ],
+    "hero": "/images/product-pages/warehouse-inventory-software/hero-warehouse-inventory.webp"
+  },
+  "wholesale-billing-software": {
+    "groups": [
+      "/images/product-pages/wholesale-billing-software/hero-billing-product-wholesale-agency.webp",
+      "/images/product-pages/wholesale-billing-software/hero-purchase-stock-wholesale-agency.webp",
+      "/images/product-pages/wholesale-billing-software/hero-outstanding-business-reports-wholesale-agency.webp"
+    ],
+    "hero": "/images/product-pages/wholesale-billing-software/hero-wholesale-agency.webp"
+  }
+}

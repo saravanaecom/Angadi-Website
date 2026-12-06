@@ -54,5 +54,5 @@
 .home-billing--plans .btn--outline { background: var(--lime); border-color: var(--lime); color: #063b20; font-weight: 800; }
 .home-billing--plans .btn--outline:hover { background: #b5f04a; border-color: #b5f04a; }
 .home-billing--plans .btn--outline:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
-@media (max-width: 760px) { .home-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 380px) { .home-plans { grid-template-columns: 1fr; } }
+@media (max-width: 1023px) { .home-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 540px) { .home-plans { grid-template-columns: 1fr; } }

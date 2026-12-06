@@ -1,140 +1,135 @@
-import { useEffect, useRef, useState } from 'react'
+import HeroPlatforms from '../components/home/HeroPlatforms'
+import { useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Check, CheckCheck, ChartNoAxesColumnIncreasing, Crown, Store, LockKeyhole, Mail, X } from 'lucide-react'
+import { Check, X, Gift, Monitor, Cloud, Smartphone, Layers, Warehouse, ArrowRight, ShieldCheck, Building2, Package, Receipt, MessageCircle, ChartLine, Wallet, ShoppingCart } from 'lucide-react'
 import Seo from '../components/Seo'
-import { PHONE_LINK, PHONE_DISPLAY } from '../data/site'
+import { PRICING_OPTIONS, FREE_FEATURES, COMPARISON_FEATURES, getComparison } from '../data/pricing'
 import '../styles/pricing.css'
 
-const common = [
-  'Supplier, customer & item master', 'Purchase & purchase return entry',
-  'Sales billing & sales return entry', 'Quotation, sale order & delivery challan',
-  'Stock inward / outward entry', 'Estimate billing', 'Supplier payment & customer receipt',
-  'Accounts group master', 'Cash voucher & bank voucher', 'Stock adjustment entry',
-  'User privileges & rights', 'Weighing scale integration', 'Thermal / laser printer support',
-  'GST reports in Excel & JSON format',
-]
-const advanced = ['Bill hold options', 'Barcode integration', 'Multiple MRP rate systems',
-  'CRM points & loyalty management', 'Product repacking management', 'Batchwise purchase',
-  'Serial number wise stock management']
-const plans = [
-  { id: 'basic', name: 'Basic', amount: 3999, Icon: Store, summary: 'For small businesses getting started.', features: ['Single company management', ...common] },
-  { id: 'standard', name: 'Standard', amount: 4999, Icon: ChartNoAxesColumnIncreasing, summary: 'Everything you need to grow your business.', features: ['Single company management', ...common, ...advanced] },
-  { id: 'premium', name: 'Premium', amount: 5999, Icon: Crown, summary: 'For businesses with advanced needs.', features: ['Multiple company management', ...common.map((f) => f === 'Stock inward / outward entry' ? 'Stock inward / outward entry & stock transfer' : f), ...advanced] },
-]
-const money = (amount) => `₹${amount.toLocaleString('en-IN')}`
-const isPreview = import.meta.env.DEV
+const TAB_ICONS = [Gift, Monitor, Cloud, Smartphone, Layers, Warehouse]
+const FREE_ICONS = [Building2, Package, ShoppingCart, Receipt, Wallet, MessageCircle, ShoppingCart, ChartLine]
 
-function PurchaseDialog({ plan, onClose, onComplete }) {
-  const dialog = useRef(null)
-  const [values, setValues] = useState({ name: '', mobile: '', email: '' })
-  const [errors, setErrors] = useState({})
-  const [unavailable, setUnavailable] = useState(false)
-  useEffect(() => {
-    const previousFocus = document.activeElement
-    const previousOverflow = document.body.style.overflow
-    document.body.style.overflow = 'hidden'
-    dialog.current.showModal()
-    return () => { document.body.style.overflow = previousOverflow; previousFocus?.focus() }
-  }, [])
-
-  function submit(event) {
-    event.preventDefault()
-    const next = {}
-    if (!values.name.trim()) next.name = 'Please enter your name.'
-    if (!/^[0-9]{10}$/.test(values.mobile)) next.mobile = 'Enter exactly 10 digits.'
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email.trim())) next.email = 'Enter a valid email address.'
-    setErrors(next)
-    if (Object.keys(next).length) {
-      event.currentTarget.elements[Object.keys(next)[0]].focus()
-      return
-    }
-    // A static site cannot verify payments. Success is a development-only preview.
-    if (isPreview) onComplete(plan)
-    else setUnavailable(true)
-  }
-  const field = (key, label, placeholder, extra = {}) => (
-    <div className="purchase-field">
-      <label htmlFor={`purchase-${key}`}>{label} <span>*</span></label>
-      <input id={`purchase-${key}`} name={key} required value={values[key]} placeholder={placeholder}
-        {...extra} aria-invalid={Boolean(errors[key])} aria-describedby={`purchase-${key}-help`}
-        onChange={(event) => {
-          setValues((v) => ({ ...v, [key]: event.target.value }))
-          setErrors((v) => ({ ...v, [key]: undefined }))
-          setUnavailable(false)
-        }} />
-      <small id={`purchase-${key}-help`} className={errors[key] ? 'purchase-error' : ''}>
-        {errors[key] || (key === 'mobile' ? 'Exactly 10 digits required' : key === 'email' ? 'Enter a valid email address' : '')}
-      </small>
-    </div>
-  )
-  return (
-    <dialog ref={dialog} className="purchase-dialog" aria-labelledby="purchase-title" aria-describedby="purchase-subtitle" onCancel={onClose} onClick={(event) => {
-      if (event.target !== event.currentTarget) return
-      const r = event.currentTarget.getBoundingClientRect()
-      if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) onClose()
-    }}>
-      <button type="button" className="purchase-close" aria-label="Close purchase dialog" onClick={onClose}><X size={24} /></button>
-      <img className="purchase-logo" src="/images/angadi-logo.webp" width="142" height="78" alt="Angadi" />
-      <h2 id="purchase-title">Buy <span>{plan.name}</span></h2>
-      <p id="purchase-subtitle">Enter your details to continue</p>
-      {isPreview && <p className="purchase-preview">Payment preview only. No money is charged and no email is sent.</p>}
-      <form onSubmit={submit} noValidate>
-        {field('name', 'Name', 'Enter your full name', { autoComplete: 'name', maxLength: 100, autoFocus: true })}
-        {field('mobile', 'Mobile No', 'Enter 10-digit mobile number', { type: 'tel', inputMode: 'numeric', autoComplete: 'tel-national', pattern: '[0-9]{10}', maxLength: 10 })}
-        {field('email', 'Email ID', 'Enter your email address', { type: 'email', autoComplete: 'email', maxLength: 254 })}
-        <div className="purchase-field">
-          <label htmlFor="purchase-amount">Amount</label>
-          <div className="purchase-amount"><input id="purchase-amount" value={money(plan.amount)} readOnly aria-describedby="purchase-amount-help" /><LockKeyhole size={20} aria-hidden="true" /></div>
-          <small id="purchase-amount-help">Set automatically for the selected annual plan</small>
-        </div>
-        {unavailable && <p className="purchase-unavailable" role="alert">Online payment is not available yet. Please <a href={PHONE_LINK}>call {PHONE_DISPLAY}</a> to purchase your plan. No payment has been taken.</p>}
-        <button type="submit" className="pricing-button">Payment</button>
-        <p className="purchase-note">All <span>*</span> fields are required</p>
-      </form>
-    </dialog>
-  )
+function Included({ value }) {
+  if (typeof value !== 'boolean') return <span>{value}</span>
+  const Icon = value ? Check : X
+  return <span className={`package-status ${value ? 'package-status--yes' : 'package-status--no'}`}><Icon size={18} aria-hidden="true" /><span className="package-sr-only">{value ? 'Included' : 'Not included'}</span></span>
 }
 
-function PaymentSuccess({ plan }) {
-  const heading = useRef(null)
-  useEffect(() => { heading.current?.focus() }, [])
-  return (
-    <section className="payment-success" aria-labelledby="success-title">
-      <p className="purchase-preview">Preview only — no payment was taken, no licence was issued and no email was sent.</p>
-      <span className="payment-success__check"><CheckCheck size={52} aria-hidden="true" /></span>
-      <h1 id="success-title" ref={heading} tabIndex={-1}>Thank you!<span>Payment successful</span></h1>
-      <p>Your payment has been received successfully.</p>
-      <div className="payment-success__details"><h2>Your billing software is ready to activate</h2><p>Your billing software activation details and licence number have been sent to your email address.</p></div>
-      <dl className="payment-success__summary"><div><dt>Plan</dt><dd>{plan.name} — Annual</dd></div><div><dt>Amount paid</dt><dd>{money(plan.amount)}</dd></div></dl>
-      <div className="payment-success__mail"><Mail size={32} aria-hidden="true" /><div><h2>Check your inbox</h2><p>Please check your spam or junk folder if you do not see the email.</p></div></div>
-      <Link to="/" className="pricing-button">Back to Home</Link>
+function FreeEdition() {
+  return <div className="free-package">
+    <div className="free-package__intro">
+      <span className="package-eyebrow">STARTER PACKAGE</span>
+      <h2>Start for Free</h2>
+      <p>Everything you need to start billing smarter.</p>
+      <div className="free-package__price"><b className="free-package__amount">₹0</b><span>Free Edition</span></div>
+      <Link to="/contact-us" className="package-button">Start Billing for Free <ArrowRight size={18} aria-hidden="true" /></Link>
+    </div>
+    <div className="free-package__features">{FREE_FEATURES.map(([title, text], i) => {
+      const Icon = FREE_ICONS[i]
+      return <article key={title}><Icon size={27} aria-hidden="true" /><div><h3>{title}</h3><p>{text}</p></div></article>
+    })}</div>
+    <ul className="package-assurances">{['No Credit Card Required', 'No Auto UPI Deduction', 'Install & Use Immediately'].map(text => <li key={text}><ShieldCheck size={22} aria-hidden="true" />{text}</li>)}</ul>
+  </div>
+}
+
+function Comparison({ option }) {
+  const { names, rows } = getComparison(option.id)
+  const bills = rows.find(([label]) => label === 'Bills').slice(1)
+  return <>
+    <div className={option.id === 'online' ? 'package-online-heading' : undefined}>
+      <header className="package-panel__heading"><span className="package-eyebrow">PACKAGE COMPARISON</span><h2>{option.title}</h2><p>Choose the right package for your business.</p></header>
+      {option.id === 'online' && <div className="package-online-platforms"><HeroPlatforms /></div>}
+    </div>
+    <div className={`package-summaries${names.length === 4 ? ' package-summaries--four' : ''}`}>
+      {names.map((name, i) => <article key={name} className="package-summary">
+        <h3>{name}</h3><p>{bills[i]}{bills[i].includes('/ day') ? ' bills' : ''}</p>
+        <Link to="/contact-us" className="package-button" aria-label={`Enquire about ${option.title} ${name}`}>Enquire Now <ArrowRight size={16} aria-hidden="true" /></Link>
+      </article>)}
+    </div>
+    {option.id === 'mobile' && <p className="package-note"><strong>Pro vs ProMax:</strong> Same features. Pro includes 15,000 bills/day; ProMax includes unlimited bills. Contact us for mobile user limits and pricing.</p>}
+    <p className="package-scroll-hint">Compare all features below. Swipe sideways on smaller screens.</p>
+    <div className="package-table-scroll" role="region" aria-label={`${option.title} feature comparison`} tabIndex={0}>
+      <table className="package-table"><caption>{option.title} — package inclusions</caption>
+        <thead><tr><th scope="col">Feature</th>{names.map(name => <th scope="col" key={name}>{name}</th>)}</tr></thead>
+        <tbody>{rows.map(([label, ...values]) => <tr key={label}><th scope="row">{label}</th>{values.map((value, i) => <td key={names[i]}><Included value={value} /></td>)}</tr>)}</tbody>
+      </table>
+    </div>
+    <div className="package-legend"><span><Included value={true} /> Included</span><span><Included value={false} /> Not included</span></div>
+  </>
+}
+
+function Hybrid() {
+  return <div className="hybrid-package">
+    <header className="package-panel__heading"><span className="package-eyebrow">ALL PRO FEATURES INCLUDED</span><h2>Angadi Hybrid</h2><p>Offline power. Online flexibility. Cloud connectivity.</p></header>
+    <div className="hybrid-package__source"><Monitor size={44} aria-hidden="true" /><h3>Offline + Online System</h3><p>Your desktop workflow, connected to the cloud.</p></div>
+    <div className="hybrid-package__cloud"><Cloud size={32} aria-hidden="true" /><strong>Cloud Connectivity</strong></div>
+    <div className="hybrid-package__connections">
+      <article><Monitor size={36} aria-hidden="true" /><h3>Web Browser Access</h3><p>Works through the cloud online.</p></article>
+      <article><Smartphone size={36} aria-hidden="true" /><h3>2 Mobile Users</h3><p>Works through the cloud online.</p></article>
+    </div>
+    <p className="hybrid-package__included"><Check size={22} aria-hidden="true" /> All Pro package features included</p>
+    <ul className="hybrid-package__features" aria-label="Included Pro features">
+      {COMPARISON_FEATURES.filter(([, , , value]) => value !== false).map(([label, , , value]) => <li key={label}>
+        <Check size={18} aria-hidden="true" />
+        <span>{label}{typeof value === 'string' && <small>{value}</small>}</span>
+      </li>)}
+    </ul>
+    <div className="hybrid-package__offer"><span className="package-eyebrow">EXCLUSIVE LAUNCH OFFER</span><p>Additional <strong>1 Computer + 1 Mobile User</strong> — <strong>FREE</strong></p></div>
+    <Link to="/contact-us" className="package-button">Enquire About Hybrid <ArrowRight size={18} aria-hidden="true" /></Link>
+  </div>
+}
+
+function Ultimate() {
+  return <div className="ultimate-package">
+    <header className="package-panel__heading"><span className="package-eyebrow">ANGADI ULTIMATE</span><h2>One Central Warehouse. Every Branch Connected.</h2><p>Manage products, purchases and stock centrally, with offline and online billing at every branch.</p></header>
+    <section className="ultimate-warehouse" aria-labelledby="ultimate-warehouse-title">
+      <Warehouse size={42} aria-hidden="true" /><h3 id="ultimate-warehouse-title">Central Warehouse</h3>
+      <p>One place to manage stock and supply every branch.</p>
+      <ul>{['Product Creation', 'Purchase Entry', 'Stock Transfer', 'Barcode Printing'].map(label => <li key={label}><Check size={17} aria-hidden="true" />{label}</li>)}</ul>
     </section>
-  )
+    <div className="ultimate-connection"><Cloud size={22} aria-hidden="true" /><span>Centralized Stock &amp; Branch Connectivity</span></div>
+    <div className="ultimate-branches">{[1, 2, 3].map(branch => <article key={branch}>
+      <Building2 size={28} aria-hidden="true" /><h3>Branch {branch}</h3><strong>Offline &amp; Online</strong><p>Receive stock, create bills and track branch sales.</p>
+    </article>)}</div>
+    <p className="ultimate-sync">Keep billing even without internet. Branch data syncs with the central system when the connection returns.</p>
+    <section className="ultimate-pro" aria-labelledby="ultimate-pro-title">
+      <h3 id="ultimate-pro-title">Pro Features</h3><p>Powerful billing and inventory tools for your growing business.</p>
+      <ul className="hybrid-package__features">{COMPARISON_FEATURES.filter(([, , , value]) => value !== false).map(([label, , , value]) => <li key={label}><Check size={18} aria-hidden="true" /><span>{label}{typeof value === 'string' && <small>{value}</small>}</span></li>)}</ul>
+    </section>
+    <Link to="/contact-us" className="package-button">Book an ULTIMATE Demo <ArrowRight size={18} aria-hidden="true" /></Link>
+  </div>
 }
 
 export default function Pricing() {
-  const [selectedPlan, setSelectedPlan] = useState(null)
-  const [completedPlan, setCompletedPlan] = useState(null)
-  return (
-    <>
-      <Seo title="Pricing Plans" description="Choose your annual Angadi billing software plan. Basic ₹3,999, Standard ₹4,999 and Premium ₹5,999." path="/pricing" />
-      <div className="pricing-page"><div className="container">
-        {completedPlan ? <PaymentSuccess plan={completedPlan} /> : <>
-          <header className="pricing-heading"><p>ANGADI PRICING</p><h1>Simple plans for your business</h1><span>Choose your annual billing software plan.</span></header>
-          <div className="pricing-grid">{plans.map(({ Icon, ...plan }) => (
-            <article className={`pricing-card${plan.id === 'standard' ? ' pricing-card--featured' : ''}`} key={plan.id} aria-labelledby={`plan-${plan.id}`}>
-              {plan.id === 'standard' && <span className="pricing-popular">MOST POPULAR</span>}
-              <div className="pricing-card__head"><Icon size={38} aria-hidden="true" /><div><h2 id={`plan-${plan.id}`}>{plan.name}</h2><p>{plan.summary}</p></div></div>
-              <div className="pricing-card__body">
-                <p className="pricing-price"><strong>{money(plan.amount)}</strong><span>/ year</span></p>
-                <ul>{plan.features.map((feature) => <li key={feature}><Check size={16} strokeWidth={3} aria-hidden="true" /><span>{feature}</span></li>)}</ul>
-                <button type="button" className="pricing-button" aria-label={`Buy ${plan.name}`} onClick={() => setSelectedPlan(plan)}>Buy</button>
-              </div>
-            </article>
-          ))}</div>
-        </>}
-      </div></div>
-      {selectedPlan && <PurchaseDialog plan={selectedPlan} onClose={() => setSelectedPlan(null)} onComplete={(plan) => { setSelectedPlan(null); setCompletedPlan(plan); window.scrollTo({ top: 0, behavior: 'instant' }) }} />}
-    </>
-  )
+  const [active, setActive] = useState('free')
+  const tabs = useRef([])
+  const option = PRICING_OPTIONS.find(item => item.id === active)
+  function navigateTabs(event, i) {
+    let next
+    if (event.key === 'ArrowRight') next = (i + 1) % PRICING_OPTIONS.length
+    if (event.key === 'ArrowLeft') next = (i + PRICING_OPTIONS.length - 1) % PRICING_OPTIONS.length
+    if (event.key === 'Home') next = 0
+    if (event.key === 'End') next = PRICING_OPTIONS.length - 1
+    if (next === undefined) return
+    event.preventDefault()
+    setActive(PRICING_OPTIONS[next].id)
+    tabs.current[next]?.focus()
+  }
+  return <>
+    <Seo title="Pricing Plans — Free, Offline, Online & Mobile" description="Compare Angadi Free Edition, Offline Software, Online 360, Mobile App and Hybrid packages. Explore Angadi Ultimate for multi-branch and warehouse software." path="/pricing" />
+    <div className="pricing-page"><div className="container">
+      <header className="pricing-heading"><p>ANGADI PRICING</p><h1>Choose Your Angadi Plan</h1><span>Flexible billing options for every business.</span></header>
+      <div className="package-tabs" role="tablist" aria-label="Billing software editions">{PRICING_OPTIONS.map((item, i) => {
+        const Icon = TAB_ICONS[i]
+        return <button key={item.id} ref={el => { tabs.current[i] = el }} id={`package-tab-${item.id}`} role="tab" type="button" aria-selected={active === item.id} aria-controls="package-panel" tabIndex={active === item.id ? 0 : -1} onClick={() => setActive(item.id)} onKeyDown={event => navigateTabs(event, i)}>
+          <Icon size={20} aria-hidden="true" />
+          <span><strong>{item.title}</strong><small>{item.subtitle}</small></span>
+        </button>
+      })}</div>
+      <section id="package-panel" className="package-panel" role="tabpanel" aria-labelledby={`package-tab-${active}`} tabIndex={0}>
+        {active === 'free' ? <FreeEdition /> : active === 'hybrid' ? <Hybrid /> : active === 'ultimate' ? <Ultimate /> : <Comparison option={option} />}
+      </section>
+      <p className="package-terms">Terms &amp; conditions apply. Contact Angadi for paid package pricing and activation details.</p>
+    </div></div>
+  </>
 }

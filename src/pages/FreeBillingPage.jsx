@@ -34,7 +34,7 @@ export default function FreeBillingPage({ product: p }) {
             <div className="pp-btns"><Link to="/contact-us" className="pp-btn pp-btn--lime">{p.slug === 'free-mobile-billing-software' ? 'Explore Mobile Billing' : 'Get Started Free'} <ArrowRight size={18} aria-hidden="true" /></Link><a href="#plans" className="pp-btn pp-btn--wa">Explore Plans</a></div>
             <p className="free-page__note">Lifetime-free offline Starter available. Online and mobile packages are priced separately.</p>
           </div>
-          <img src={`/images/hero/hero-${p.image}-720.webp`} width="720" height="480" alt={`${p.short} business billing illustration`} fetchPriority="high" />
+          <img src={p.heroImage} width={p.heroWidth} height={p.heroHeight} alt={`Angadi ${p.short} promotional banner`} fetchPriority="high" />
         </div>
       </div>
     </section>
