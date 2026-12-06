@@ -1,3 +1,4 @@
+import { createBusinessProduct } from './business'
 import { Store, Truck, Package, Pill, Warehouse, Receipt, FileCheck, FileText, Cloud, Globe, Building2, TabletSmartphone, ChartLine, MapPin, ReceiptText, CloudCog, Smartphone } from 'lucide-react'
 import { RETAIL_PRODUCTS } from './retail'
 
@@ -9,26 +10,26 @@ export const CATEGORIES = [
   {
     id: 'distribution', title: 'Distribution Software', icon: Truck,
     items: [
-      planned('wholesale-billing-software', 'Wholesale', Truck, 'Bulk billing, party-wise rates and outstanding.'),
-      planned('fmcg-distributor-billing-software', 'FMCG Distributor', Package, 'Beat-wise orders, schemes and van stock.'),
-      planned('pharma-distributor-billing-software', 'Pharma Distributor', Pill, 'Batch, expiry and drug licence details.'),
-      planned('warehouse-inventory-software', 'Warehouse & Inventory', Warehouse, 'Rack-wise stock, inward and dispatch.'),
+      createBusinessProduct('wholesale-billing-software', 'Wholesale', Truck, 'Bulk billing, party-wise rates and outstanding.'),
+      createBusinessProduct('fmcg-distributor-billing-software', 'FMCG Distributor', Package, 'Beat-wise orders, schemes and van stock.'),
+      createBusinessProduct('pharma-distributor-billing-software', 'Pharma Distributor', Pill, 'Batch, expiry and drug licence details.'),
+      createBusinessProduct('warehouse-inventory-software', 'Warehouse & Inventory', Warehouse, 'Rack-wise stock, inward and dispatch.'),
     ],
   },
   {
     id: 'gst', title: 'GST Invoicing Software', icon: ReceiptText,
     items: [
-      planned('gst-billing-software', 'GST Billing', Receipt, 'GST invoices, HSN and GSTR-ready reports.'),
-      planned('e-invoice-e-way-bill-software', 'E-Invoice & E-Way Bill', FileCheck, 'IRN and e-way bills from the invoice.'),
-      planned('quotation-invoice-software', 'Quotation & Invoice', FileText, 'Quotes that turn into invoices in one click.'),
+      createBusinessProduct('gst-billing-software', 'GST Billing', Receipt, 'GST invoices, HSN and GSTR-ready reports.'),
+      createBusinessProduct('e-invoice-e-way-bill-software', 'E-Invoice & E-Way Bill', FileCheck, 'IRN and e-way bills from the invoice.'),
+      createBusinessProduct('quotation-invoice-software', 'Quotation & Invoice', FileText, 'Quotes that turn into invoices in one click.'),
     ],
   },
   {
     id: 'cloud', title: 'Cloud Billing Software', icon: CloudCog,
     items: [
-      planned('cloud-billing-software', 'Cloud Billing', Cloud, 'Bill anywhere, data safe in the cloud.'),
-      planned('web-billing-software', 'Web-Based Billing', Globe, 'Bill from any browser, no installation.'),
-      planned('multi-branch-billing-software', 'Multi-Branch Billing', Building2, 'HO and branches on one dashboard.'),
+      createBusinessProduct('cloud-billing-software', 'Cloud Billing', Cloud, 'Bill anywhere, data safe in the cloud.'),
+      createBusinessProduct('web-billing-software', 'Web-Based Billing', Globe, 'Bill from any browser, no installation.'),
+      createBusinessProduct('multi-branch-billing-software', 'Multi-Branch Billing', Building2, 'HO and branches on one dashboard.'),
     ],
   },
   {

@@ -1,0 +1,622 @@
+{
+  "wholesale-billing-software": {
+    "hero": "From a repeat retailer order to a large customer purchase, a wholesale counter needs consistent prices and a clear view of money due. Keep sales, receipts and supplier purchases organized so your staff can answer customer queries without searching through separate notebooks.",
+    "intros": [
+      "A busy wholesale counter handles repeat buyers, changing quantities and negotiated prices. Keeping the customer account and invoice details together makes it easier to review an order before goods leave the shop.",
+      "Purchasing decisions work best when the team can see what has arrived, what has been sold and what remains on the shelf. Use a consistent routine for supplier bills and returned goods to make stock records easier to trust.",
+      "A sales total alone does not show how much money has been collected. Review customer balances alongside sales and purchase activity to decide which accounts need follow-up and which products need replenishment."
+    ],
+    "items": [
+      [
+        [
+          "Repeat-order preparation",
+          "Review past orders and confirm current rates."
+        ],
+        [
+          "Clear payment records",
+          "Compare billed amounts with payments received."
+        ],
+        [
+          "Invoice handover",
+          "Check invoice details before dispatch."
+        ]
+      ],
+      [
+        [
+          "Receiving checks",
+          "Check delivered goods against supplier bills."
+        ],
+        [
+          "Purchase cost review",
+          "Review past costs before placing new orders."
+        ],
+        [
+          "Opening-stock preparation",
+          "Start with clear item names and counted stock."
+        ]
+      ],
+      [
+        [
+          "Collection planning",
+          "Check recent receipts before chasing dues."
+        ],
+        [
+          "Daily handover",
+          "Review bills and open queries at day end."
+        ],
+        [
+          "Demo with your workflow",
+          "Bring sample orders and bills to your demo."
+        ]
+      ]
+    ],
+    "faqs": [
+      [
+        "What should I prepare before moving my wholesale records?",
+        "Prepare your item list, current quantities, customer and supplier details, and opening balances. Review duplicate names and old balances before agreeing the migration scope with Angadi."
+      ],
+      [
+        "How does organized billing help with credit customers?",
+        "It keeps invoice and receipt information available for account review. Your team can explain pending amounts using transaction records instead of relying on memory."
+      ]
+    ]
+  },
+  "fmcg-distributor-billing-software": {
+    "hero": "FMCG distribution involves more than preparing an invoice. Retailer visits, scheme details, vehicle loading and collection follow-ups all need clear records. Bring these daily activities into an organized routine that your office and field team can understand.",
+    "intros": [
+      "Retailer orders can vary by route, visit and current offer. Keep the order details clear before loading begins, so the office and delivery team understand the products and quantities requested.",
+      "A vehicle load needs to be checked against what is delivered and what returns. Keep a consistent record of stock handed over to the route team and review differences when the round is complete.",
+      "Review orders, deliveries and collections together at the end of a route. This gives the next sales visit a clearer starting point and helps the office resolve pending retailer queries."
+    ],
+    "items": [
+      [
+        [
+          "Visit preparation",
+          "Review retailer accounts before each visit."
+        ],
+        [
+          "Order confirmation",
+          "Confirm quantities and offers before billing."
+        ],
+        [
+          "Office-to-field handover",
+          "Share clear order details with delivery staff."
+        ]
+      ],
+      [
+        [
+          "Loading review",
+          "Check vehicle loads against planned orders."
+        ],
+        [
+          "Returned-load checks",
+          "Review returned goods after each route."
+        ],
+        [
+          "Replenishment preparation",
+          "Check stock before ordering for upcoming routes."
+        ]
+      ],
+      [
+        [
+          "Collection handover",
+          "Match route collections with retailer accounts."
+        ],
+        [
+          "Retailer follow-ups",
+          "Keep pending dues ready for the next visit."
+        ],
+        [
+          "Route demo checklist",
+          "Bring route and vehicle-load examples to a demo."
+        ]
+      ]
+    ],
+    "faqs": [
+      [
+        "What information helps set up a distributor workflow?",
+        "Prepare retailer details, route lists, item records, opening balances and examples of your current schemes. Discuss vehicle stock and collection procedures with the setup team."
+      ],
+      [
+        "Should the delivery team use the same records as the office?",
+        "A shared understanding of order references, quantities and receipts makes reconciliation easier. Confirm the devices, access and synchronization included in your chosen package."
+      ]
+    ]
+  },
+  "pharma-distributor-billing-software": {
+    "hero": "When the same medicine is received in different batches, a quantity total is only part of the stock picture. Keep batch references, expiry details and party records organized so your team can review the right information during purchases, billing and returns.",
+    "intros": [
+      "Accurate product and party records are the starting point for pharmaceutical distribution. Review names, pack descriptions and transaction details carefully so staff can distinguish similar products during billing.",
+      "The same product may have several batches with different expiry dates. A clear receiving and review process helps staff understand which stock is being supplied and which records need attention.",
+      "Use transaction history to investigate stock questions and account differences. Pair software records with your business checks so exceptions are reviewed by the right person."
+    ],
+    "items": [
+      [
+        [
+          "Product identification",
+          "Use clear medicine names and pack details."
+        ],
+        [
+          "Customer record review",
+          "Check customer details before issuing bills."
+        ],
+        [
+          "Invoice query handling",
+          "Review the original invoice for supply queries."
+        ]
+      ],
+      [
+        [
+          "Receiving verification",
+          "Check incoming batch and expiry details."
+        ],
+        [
+          "Expiry review routine",
+          "Review expiry records during stock checks."
+        ],
+        [
+          "Returned-product separation",
+          "Check returned goods before updating stock."
+        ]
+      ],
+      [
+        [
+          "Batch investigation",
+          "Trace stock queries using batch references."
+        ],
+        [
+          "Supplier account review",
+          "Compare supplier bills, returns and payments."
+        ],
+        [
+          "Implementation preparation",
+          "Bring batch and invoice examples to your demo."
+        ]
+      ]
+    ],
+    "faqs": [
+      [
+        "What should I check in a pharma software demo?",
+        "Use examples with multiple batches, different expiry dates and a product return. Review how staff enter, find and report that information before selecting a package."
+      ],
+      [
+        "Can software records replace physical stock checks?",
+        "No. Regular counts and product-condition checks remain part of warehouse operations. Compare physical findings with recorded quantities and investigate differences."
+      ]
+    ]
+  },
+  "warehouse-inventory-software": {
+    "hero": "A warehouse works better when receiving, storage and dispatch teams can follow the same product references. Keep goods movement organized from the first delivery check to the final dispatch review, with clear records to support stock counts and everyday enquiries.",
+    "intros": [
+      "Every stock record begins at receiving. Capture the right product and quantity information while the delivery is being checked, then keep the reference available for the storage team.",
+      "Storage records should help staff locate goods and understand what is ready to move. Clear dispatch references also make it easier to investigate a quantity difference after a shipment leaves.",
+      "Regular review brings physical stock and recorded activity together. Look at product availability and movement history before making decisions about replenishment or storage."
+    ],
+    "items": [
+      [
+        [
+          "Delivery reconciliation",
+          "Check delivered quantities against documents."
+        ],
+        [
+          "Consistent item references",
+          "Use consistent product names and references."
+        ],
+        [
+          "Receiving handover",
+          "Share receiving details with the storage team."
+        ]
+      ],
+      [
+        [
+          "Picking preparation",
+          "Check items and quantities before picking."
+        ],
+        [
+          "Location review",
+          "Update rack records when goods are moved."
+        ],
+        [
+          "Dispatch verification",
+          "Check outgoing goods before dispatch."
+        ]
+      ],
+      [
+        [
+          "Count preparation",
+          "Plan counts around incoming and outgoing goods."
+        ],
+        [
+          "Difference investigation",
+          "Review stock movements before fixing balances."
+        ],
+        [
+          "Warehouse setup review",
+          "Bring your layout and stock list to the demo."
+        ]
+      ]
+    ],
+    "faqs": [
+      [
+        "How should I prepare my warehouse for software setup?",
+        "Prepare product references, storage locations and counted opening quantities. Agree how your team will record receiving, movements and dispatch before daily use begins."
+      ],
+      [
+        "Are RFID and ERP integrations included?",
+        "Do not assume they are included. Share your equipment and external-system requirements with Angadi and confirm compatibility, scope and costs before choosing a package."
+      ]
+    ]
+  },
+  "gst-billing-software": {
+    "hero": "Bring invoice information and business records together so your team can review a transaction without collecting details from several places. Maintain clear customer, item and purchase records, and use your accountant’s guidance when setting up tax information for your business.",
+    "intros": [
+      "A clear invoice starts with accurate business and product details. Review the information your staff uses repeatedly so daily billing follows a consistent process.",
+      "Organized sales and purchase information helps explain how a transaction was recorded. Keep the underlying documents and account references available when questions arise.",
+      "Regular checks are easier than reconstructing records at the end of a period. Review billing entries with the person responsible for your accounts and confirm the reports available in your package."
+    ],
+    "items": [
+      [
+        [
+          "Customer details review",
+          "Check customer addresses and tax details."
+        ],
+        [
+          "Product and service descriptions",
+          "Use clear item descriptions and product codes."
+        ],
+        [
+          "Invoice presentation",
+          "Check invoice formats with a sample bill."
+        ]
+      ],
+      [
+        [
+          "Document organization",
+          "Keep purchase and sales references organized."
+        ],
+        [
+          "Receipts and balances",
+          "Match receipts with customer invoices."
+        ],
+        [
+          "Correction review",
+          "Agree how staff review billing corrections."
+        ]
+      ],
+      [
+        [
+          "Period-end preparation",
+          "Resolve missing entries before account review."
+        ],
+        [
+          "Export requirements",
+          "Confirm report formats with your accountant."
+        ],
+        [
+          "Setup walkthrough",
+          "Test sample bills with your accounts team."
+        ]
+      ]
+    ],
+    "faqs": [
+      [
+        "What information should I prepare for GST billing setup?",
+        "Prepare business and customer details, product or service descriptions, and tax settings reviewed by your accountant. Use sample invoices to confirm the setup before regular billing."
+      ],
+      [
+        "Can my accountant use the billing records?",
+        "Review the available reports and export formats with both your accountant and Angadi. Confirm that the selected package provides the information needed for your accounting workflow."
+      ]
+    ]
+  },
+  "e-invoice-e-way-bill-software": {
+    "hero": "Preparing an invoice and completing an external document workflow are separate steps. Keep the underlying transaction information clear, review responses carefully and agree a process for exceptions before using integrations in day-to-day dispatch.",
+    "intros": [
+      "Start with the transaction your business intends to process. Checking party references, item information and values early makes it easier to investigate any issue later in the workflow.",
+      "External document processing depends on the selected integration and business setup. Walk through a complete example with Angadi to understand the information, connectivity and access needed.",
+      "A submitted request should not be treated as completed until the outcome has been reviewed. Decide who follows up exceptions and how the team checks document references before dispatch."
+    ],
+    "items": [
+      [
+        [
+          "Source-data check",
+          "Check invoice details against the order."
+        ],
+        [
+          "Party reference review",
+          "Review party identifiers and addresses."
+        ],
+        [
+          "Internal handover",
+          "Assign invoice and transport checks clearly."
+        ]
+      ],
+      [
+        [
+          "Demonstration scenario",
+          "Review a sample invoice in your demo."
+        ],
+        [
+          "Access preparation",
+          "Confirm integration access with the setup team."
+        ],
+        [
+          "Interruption procedure",
+          "Agree how staff handle processing failures."
+        ]
+      ],
+      [
+        [
+          "Result verification",
+          "Check results before using document references."
+        ],
+        [
+          "Duplicate-request review",
+          "Check earlier status before retrying a request."
+        ],
+        [
+          "Document handover",
+          "Keep final document references ready to share."
+        ]
+      ]
+    ],
+    "faqs": [
+      [
+        "What should I confirm before enabling an integration?",
+        "Confirm your business requirements with your accountant, then review supported processing, setup requirements, connectivity, package terms and exception handling with Angadi."
+      ],
+      [
+        "What happens if a request does not complete?",
+        "Follow the agreed checking and recovery procedure for your integration. Review the earlier request status before retrying and ask support when the outcome is unclear."
+      ]
+    ]
+  },
+  "quotation-invoice-software": {
+    "hero": "A quotation sets expectations before a sale is confirmed. Keep the proposed products, quantities and prices clear, then review any changes before preparing the final invoice. An organized quotation history helps your team continue customer discussions with the right information.",
+    "intros": [
+      "Customers should be able to understand what your quotation covers. Use clear item descriptions and review the proposed quantities and prices before sharing an offer.",
+      "Accepted quotations may still need a final check before billing. Confirm the customer’s agreed requirements and update any changed quantities or details before issuing the invoice.",
+      "Keep commercial discussions connected to the relevant quotation and invoice. Your staff can then answer follow-up questions without rebuilding the history from scattered notes."
+    ],
+    "items": [
+      [
+        [
+          "Requirement review",
+          "Confirm customer needs before preparing quotes."
+        ],
+        [
+          "Offer clarity",
+          "Review offer terms before sharing a quote."
+        ],
+        [
+          "Pre-send check",
+          "Check customer details and quoted quantities."
+        ]
+      ],
+      [
+        [
+          "Accepted scope check",
+          "Confirm accepted items before invoicing."
+        ],
+        [
+          "Final amount review",
+          "Review final quantities, rates and tax details."
+        ],
+        [
+          "Order handover",
+          "Share confirmed order details with staff."
+        ]
+      ],
+      [
+        [
+          "Customer discussion history",
+          "Review past quotes before making a new offer."
+        ],
+        [
+          "Pending enquiry review",
+          "Follow up quotations awaiting a decision."
+        ],
+        [
+          "Billing handover",
+          "Review accepted orders and pending invoices."
+        ]
+      ]
+    ],
+    "faqs": [
+      [
+        "Should I check a quotation before converting it?",
+        "Yes. Confirm the accepted scope, quantities, prices and customer details before preparing the final invoice. Review any changes with the customer first."
+      ],
+      [
+        "Can I use my existing quotation layout?",
+        "Bring a sample to the demo. Angadi can review your required fields and explain the formats and customization options available for your selected package."
+      ]
+    ]
+  },
+  "cloud-billing-software": {
+    "hero": "A connected setup should make it easier for the counter team and the owner to work from organized business records. Start with the billing tasks you need every day, then choose the access, reporting and device options that fit your operation.",
+    "intros": [
+      "Choose a workflow that supports the people creating bills as well as those reviewing the business. Confirm what each user needs to see and how the selected setup fits the counter’s daily routine.",
+      "Consistent product and customer information matters across connected devices. Prepare your records before setup and agree how changes will be checked during normal operations.",
+      "Owners need useful information, not just more screens. Review the sales, stock and account information you use for decisions and confirm the views available in your chosen package."
+    ],
+    "items": [
+      [
+        [
+          "Counter routine",
+          "Review daily billing and printing steps."
+        ],
+        [
+          "Payment review",
+          "Check receipts and unresolved payment entries."
+        ],
+        [
+          "Connection planning",
+          "Confirm options for internet interruptions."
+        ]
+      ],
+      [
+        [
+          "Record preparation",
+          "Clean up item and customer records first."
+        ],
+        [
+          "Change coordination",
+          "Agree who can update product information."
+        ],
+        [
+          "Synchronization review",
+          "Review supported device sync in your demo."
+        ]
+      ],
+      [
+        [
+          "Owner review routine",
+          "Choose reports for daily business reviews."
+        ],
+        [
+          "Account access planning",
+          "Match user access to staff responsibilities."
+        ],
+        [
+          "Recovery preparation",
+          "Confirm backup and recovery arrangements."
+        ]
+      ]
+    ],
+    "faqs": [
+      [
+        "Does cloud billing mean every feature is available on every device?",
+        "No. Device support and functions depend on the chosen setup. Review your counter, browser and mobile requirements with Angadi before selecting a package."
+      ],
+      [
+        "What should I ask about backups?",
+        "Ask which records are covered, how recovery works and what package terms apply. Confirm these details with Angadi rather than assuming a particular cloud provider or retention period."
+      ]
+    ]
+  },
+  "web-billing-software": {
+    "hero": "Browser billing can simplify how a team accesses its everyday work, but the practical details still matter. Review sign-in, product records, invoice preparation and printing with the devices you already use before deciding on a web-based setup.",
+    "intros": [
+      "A browser workflow should be straightforward for the person at the counter. Test the steps your staff repeats most often and confirm compatibility with the devices used in your business.",
+      "Keep item, customer and transaction information organized so staff can find the correct record during a sale. A clean starting list makes a new workflow easier to introduce.",
+      "Plan how staff sign in, print invoices and respond to connection problems before daily use begins. Review the complete counter setup, not only the billing screen."
+    ],
+    "items": [
+      [
+        [
+          "Sign-in routine",
+          "Agree a secure counter sign-in routine."
+        ],
+        [
+          "Billing walkthrough",
+          "Test your usual sale in the web demo."
+        ],
+        [
+          "Device review",
+          "Check billing on your browsers and devices."
+        ]
+      ],
+      [
+        [
+          "Customer lookup",
+          "Keep customer names and details consistent."
+        ],
+        [
+          "Product preparation",
+          "Review item descriptions and prices first."
+        ],
+        [
+          "Transaction follow-up",
+          "Use invoice references for customer queries."
+        ]
+      ],
+      [
+        [
+          "Printer check",
+          "Test a sample bill on your actual printer."
+        ],
+        [
+          "Shift handover",
+          "Agree sign-out and counter handover steps."
+        ],
+        [
+          "Connectivity plan",
+          "Confirm options for connection interruptions."
+        ]
+      ]
+    ],
+    "faqs": [
+      [
+        "Can I use a web setup with my current printer?",
+        "Compatibility depends on the printer, browser and invoice format. Use your printer model and a sample bill during the demonstration to confirm the setup."
+      ],
+      [
+        "What should I test before starting browser billing?",
+        "Test sign-in, item selection, invoice creation and printing on your actual devices. Review access controls and what to do when connectivity is unavailable."
+      ]
+    ]
+  },
+  "multi-branch-billing-software": {
+    "hero": "As a business adds locations, clear product records and consistent reporting become more important. Coordinate the work of branch teams and head office while keeping each location’s sales, stock movements and responsibilities easy to review.",
+    "intros": [
+      "Each branch needs a reliable counter routine, while head office needs information it can compare. Agree the common product references and branch responsibilities before introducing the setup across locations.",
+      "A transfer involves both the sending and receiving location. Keep quantities and references clear at each stage so stock questions can be traced to the correct movement.",
+      "Review branch results in context rather than comparing totals alone. Consider the reporting period, recorded transactions and any unresolved entries when discussing business performance."
+    ],
+    "items": [
+      [
+        [
+          "Shared product references",
+          "Use consistent product references at branches."
+        ],
+        [
+          "Local responsibilities",
+          "Assign billing and stock duties at each branch."
+        ],
+        [
+          "Branch opening records",
+          "Check opening stock and balances by location."
+        ]
+      ],
+      [
+        [
+          "Transfer handover",
+          "Match sent and received transfer quantities."
+        ],
+        [
+          "Stock difference review",
+          "Review stock differences before replenishing."
+        ],
+        [
+          "Location planning",
+          "Compare branch stock before moving goods."
+        ]
+      ],
+      [
+        [
+          "Consistent reporting periods",
+          "Compare branch results over matching dates."
+        ],
+        [
+          "Manager follow-up",
+          "Assign follow-ups for branch review questions."
+        ],
+        [
+          "Phased rollout",
+          "Review one branch before a wider rollout."
+        ]
+      ]
+    ],
+    "faqs": [
+      [
+        "What should I prepare for a multi-branch demonstration?",
+        "Share the number of locations, users, devices and current stock-transfer procedure. Bring examples of the reports head office and branch managers need."
+      ],
+      [
+        "How should branch stock transfers be checked?",
+        "Compare the sending record with the receiving quantities using a common reference. Review differences promptly and confirm the transfer workflow available in your package."
+      ]
+    ]
+  }
+}

@@ -64,12 +64,12 @@ function buildJsonLd(p, path, description, count) {
         name: `Angadi ${p.h1}`,
         applicationCategory: 'BusinessApplication',
         applicationSubCategory: 'Point of Sale',
-        operatingSystem: 'Windows, macOS, Web, Android, iOS',
+        operatingSystem: p.operatingSystem || 'Windows, macOS, Web, Android, iOS',
         url: SITE_URL + path,
         description,
         areaServed: [{ '@type': 'City', name: 'Chennai' }, { '@type': 'State', name: 'Tamil Nadu' }],
         featureList: p.groups.flatMap((g) => g.items.map(([, t]) => t)),
-        offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR', description: '14-day free trial' },
+        ...(p.offer === null ? {} : { offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR', description: '14-day free trial' } }),
         publisher: { '@type': 'Organization', name: 'Angadi', url: SITE_URL, telephone: `+91${PHONE}` },
       },
       {
@@ -116,12 +116,12 @@ export default function ProductPage({ product: p }) {
             <h1>{p.h1} <em>{p.h1em}</em></h1>
             <p className="pp-hero__text">{p.heroText}</p>
             <CtaButtons />
-            <StatStrip stats={stats} />
+            {p.showStats !== false && <StatStrip stats={stats} />}
           </div>
           <div className="pp-dev pp-dev--hero">
             <div className="pp-lap"><DeviceImage image={p.hero.image} alt={p.hero.alt} eager /></div>
             <i className="pp-lap__base" aria-hidden="true" />
-            <PhoneMock label="Live Sales" amount="₹1,24,800" foot="3 branches · synced" bars={[30, 55, 45, 70, 60, 85, 100]} />
+            {p.showPhone !== false && <PhoneMock label="Live Sales" amount="₹1,24,800" foot="3 branches · synced" bars={[30, 55, 45, 70, 60, 85, 100]} />}
           </div>
         </div>
       </section>
@@ -161,7 +161,7 @@ export default function ProductPage({ product: p }) {
         </section>
       ))}
 
-      <section className="pp-hw" aria-labelledby="hw-title">
+      {p.showHardware !== false && <section className="pp-hw" aria-labelledby="hw-title">
         <div className="container">
           <div className="pp-head">
             <p className="pp-eyebrow">Hardware Ready</p>
@@ -173,7 +173,7 @@ export default function ProductPage({ product: p }) {
             ))}
           </ul>
         </div>
-      </section>
+      </section>}
 
       <section className="pp-faq" aria-labelledby="faq-title">
         <div className="container">
@@ -198,7 +198,7 @@ export default function ProductPage({ product: p }) {
           <div className="pp-cta__box">
             <div>
               <h2 id="cta-title">{p.cta}</h2>
-              <p>Free installation, free training and 14 days free trial. No credit card needed.</p>
+              <p>{p.ctaText || 'Free installation, free training and 14 days free trial. No credit card needed.'}</p>
             </div>
             <CtaButtons />
           </div>
