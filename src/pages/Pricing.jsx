@@ -32,14 +32,31 @@ function FreeEdition() {
   </div>
 }
 
+function MobilePlanFeatures({ option, names, rows, bills }) {
+  const [selected, setSelected] = useState(0)
+  return <div className="mobile-plan">
+    <div className="mobile-plan__selector" role="group" aria-label="Choose a plan">
+      {names.map((name, index) => <button type="button" key={name} aria-pressed={selected === index} onClick={() => setSelected(index)}>{name}</button>)}
+    </div>
+    <section aria-label={`${names[selected]} package features`}>
+      <header className="mobile-plan__summary"><h3>{names[selected]} Package</h3><p>{bills[selected]}{bills[selected].includes('/ day') ? ' bills' : ''}</p></header>
+      <dl className="mobile-plan__features">{rows.map(([label, ...values]) => <div key={label} className={typeof values[selected] === 'boolean' ? 'mobile-plan__feature' : 'mobile-plan__feature mobile-plan__feature--detail'}>
+        <dt>{label}</dt><dd><Included value={values[selected]} /></dd>
+      </div>)}</dl>
+      <Link to="/contact-us" className="package-button" aria-label={`Enquire about ${option.title} ${names[selected]}`}>Enquire About {names[selected]} <ArrowRight size={16} aria-hidden="true" /></Link>
+    </section>
+  </div>
+}
+
 function Comparison({ option }) {
   const { names, rows } = getComparison(option.id)
   const bills = rows.find(([label]) => label === 'Bills').slice(1)
-  return <>
+  return <div className="package-comparison">
     <div className={option.id === 'online' ? 'package-online-heading' : undefined}>
       <header className="package-panel__heading"><span className="package-eyebrow">PACKAGE COMPARISON</span><h2>{option.title}</h2><p>Choose the right package for your business.</p></header>
       {option.id === 'online' && <div className="package-online-platforms"><HeroPlatforms /></div>}
     </div>
+    <MobilePlanFeatures key={option.id} option={option} names={names} rows={rows} bills={bills} />
     <div className={`package-summaries${names.length === 4 ? ' package-summaries--four' : ''}`}>
       {names.map((name, i) => <article key={name} className="package-summary">
         <h3>{name}</h3><p>{bills[i]}{bills[i].includes('/ day') ? ' bills' : ''}</p>
@@ -55,7 +72,7 @@ function Comparison({ option }) {
       </table>
     </div>
     <div className="package-legend"><span><Included value={true} /> Included</span><span><Included value={false} /> Not included</span></div>
-  </>
+  </div>
 }
 
 function Hybrid() {

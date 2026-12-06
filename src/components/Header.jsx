@@ -168,7 +168,7 @@ export default function Header() {
                           <Icon size={22} strokeWidth={1.7} aria-hidden="true" />
                           {link.label}
                         </NavLink>
-                        {isProducts && <MobileProducts />}
+                        {isProducts && open && <MobileProducts />}
                       </li>
                     )
                   })}

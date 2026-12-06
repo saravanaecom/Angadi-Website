@@ -7,6 +7,12 @@ import { HERO_SLIDES, HERO_SIZES, heroSrc, heroSrcSet } from '../../data/heroSli
 
 const AUTOPLAY_MS = 6000
 
+function highlightText(text, highlight) {
+  if (!highlight) return text
+  const [before, after] = text.split(highlight)
+  return <>{before}<strong>{highlight}</strong>{after}</>
+}
+
 export default function Hero() {
   const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
@@ -69,8 +75,8 @@ export default function Hero() {
                   {sl.title[1]}<br />
                   <span>{sl.title[2]}</span></>}
                 </Title>
-                <p className="hero__text">{sl.text}</p>
-                {sl.secondaryText && <p className="hero__text">{sl.secondaryText}</p>}
+                <p className="hero__text">{highlightText(sl.text, sl.textHighlight)}</p>
+                {sl.secondaryText && <p className="hero__text">{highlightText(sl.secondaryText, sl.secondaryHighlight)}</p>}
                 <div className="btn-row">
                   <Link to="/contact-us" className="btn btn--primary btn--lg">
                     {sl.cta || 'Free Trial (14 Days)'} <ArrowRight size={18} />

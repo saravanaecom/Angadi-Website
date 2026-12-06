@@ -1,7 +1,7 @@
 import FREE_BILLING_PAGES from '../data/freeBillingPages.json'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, ChevronRight, Gift, Store, Receipt, Monitor, Smartphone, Building2 } from 'lucide-react'
+import { ArrowRight, ChevronRight, Gift, Store, Receipt, Monitor, Smartphone, Building2, Package } from 'lucide-react'
 import { CATEGORIES, PRODUCT_COUNT, itemPath } from '../data/products/catalog'
 
 const FREE_ICONS = [Store, Receipt, Monitor, Smartphone, Building2]
@@ -68,15 +68,19 @@ export function MegaMenu({ open, onEnter, onLeave, onClose }) {
 
 // Mobile menu: one collapsible block per category
 export function MobileProducts() {
+  const [expanded, setExpanded] = useState(false)
   return (
-    <div className="nav__sub">
-      {MENU_CATEGORIES.map((c, i) => (
-        <details key={c.id} open={i === 0}>
+    <details className="nav__mobile-products" onToggle={(event) => setExpanded(event.currentTarget.open)}>
+      <summary className="nav__link"><Package size={22} strokeWidth={1.7} aria-hidden="true" /> Products</summary>
+      {expanded && <div className="nav__sub">
+      {MENU_CATEGORIES.map((c) => (
+        <details key={c.id}>
           <summary><c.icon size={18} aria-hidden="true" /> {c.title}</summary>
           <div className="nav__sub-list">{c.items.map((p) => <Item key={p.slug} p={p} compact />)}</div>
         </details>
       ))}
       <Link to="/products" className="nav__sub-all">View all products <ArrowRight size={16} aria-hidden="true" /></Link>
-    </div>
+      </div>}
+    </details>
   )
 }

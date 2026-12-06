@@ -159,3 +159,35 @@
   .package-online-platforms .platforms__list { justify-content: center; }
 }
 
+
+/* Mobile plan cards share the desktop comparison data. */
+.mobile-plan { display: none; }
+@media (max-width: 767px) {
+  .package-comparison > .package-summaries,
+  .package-comparison > .package-scroll-hint,
+  .package-comparison > .package-table-scroll,
+  .package-comparison > .package-legend { display: none; }
+  .mobile-plan { display: block; min-width: 0; margin-bottom: 22px; }
+  .mobile-plan__selector { display: flex; gap: 4px; padding: 5px; margin-bottom: 16px; border-radius: 12px; background: #edf5e8; }
+  .mobile-plan__selector button { flex: 1; min-width: 0; min-height: 44px; padding: 8px 3px; border: 0; border-radius: 8px; background: transparent; color: #063e29; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+  .mobile-plan__selector button[aria-pressed="true"] { background: #07532b; color: white; box-shadow: 0 2px 6px #063e2920; }
+  .mobile-plan__selector button:focus-visible { outline: 3px solid #77bd23; outline-offset: 2px; }
+  .mobile-plan__summary { padding: 18px; border: 1px solid #c3dcb2; border-radius: 12px; background: #f1f9e9; }
+  .mobile-plan__summary h3 { font-size: 22px; }
+  .mobile-plan__summary p { color: #536858; margin-top: 6px; font-size: 14px; }
+  .mobile-plan__features { display: grid; gap: 8px; margin: 12px 0 16px; }
+  .mobile-plan__feature { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px; border: 1px solid #d9e6d5; border-radius: 10px; background: white; }
+  .mobile-plan__feature dt { font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
+  .mobile-plan__feature dd { margin: 0; flex-shrink: 0; }
+  .mobile-plan__feature--detail { display: block; }
+  .mobile-plan__feature--detail dd { margin-top: 6px; color: #536858; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+  .mobile-plan .package-button { width: 100%; }
+}
+
+/* Keep contact actions from covering pricing features on phones. */
+@media (max-width: 767px) {
+  body:has(.pricing-page) .float-contact { position: static; justify-content: center; margin: 20px 16px; }
+  body:has(.pricing-page) .float-contact__actions { flex-direction: row; }
+  .mobile-plan__feature dt { min-width: 0; }
+  .mobile-plan__features { grid-template-columns: minmax(0, 1fr); }
+}

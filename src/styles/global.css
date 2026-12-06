@@ -753,6 +753,15 @@ a.mega__item:hover .mega__ic { background: linear-gradient(135deg, #063b20, var(
 .mega__foot { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; padding: 12px 18px; border-top: 1px solid #e3ece6; background: #fbfdfb; font-size: 13px; color: #64748b; }
 .mega__foot a { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; color: var(--green); }
 .nav__sub { display: none; }
+.nav__mobile-products { display: none; }
+@media (max-width: 1080px) {
+  .nav__item--mega > .nav__link { display: none; }
+  .nav__mobile-products { display: block; }
+  .nav__mobile-products > summary { cursor: pointer; list-style: none; }
+  .nav__mobile-products > summary::-webkit-details-marker { display: none; }
+  .nav__mobile-products > summary::after { content: '+'; margin-left: auto; color: var(--green); font-size: 18px; }
+  .nav__mobile-products[open] > summary::after { content: '−'; }
+}
 @media (prefers-reduced-motion: reduce) { .mega { transition: none; } }
 @media (max-width: 1080px) {
   .mega { display: none; }
