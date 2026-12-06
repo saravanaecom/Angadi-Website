@@ -4,122 +4,212 @@
 
   <url>
        <loc>https://www.angadii.in/</loc>
-       <lastmod>2026-11-11T23:21:56+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>1.0000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/contact-us</loc>
-       <lastmod>2026-11-12T03:04:16+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/about-us</loc>
-       <lastmod>2026-11-12T05:53:02+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/products</loc>
-       <lastmod>2026-11-12T03:04:09+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/products/supermarket-billing-software</loc>
-       <lastmod>2026-11-12T03:04:21+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/products/grocery-billing-software</loc>
-       <lastmod>2026-11-12T03:04:21+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/products/retail-shop-billing-software</loc>
-       <lastmod>2026-11-12T03:04:23+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/products/vegetable-fruit-billing-software</loc>
-       <lastmod>2026-11-12T03:04:20+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/products/garments-textile-billing-software</loc>
-       <lastmod>2026-11-12T05:53:02+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/products/footwear-billing-software</loc>
-       <lastmod>2026-11-12T03:04:13+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/products/mobile-computer-shop-billing-software</loc>
-       <lastmod>2026-11-12T03:04:19+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/products/spa-salon-billing-software</loc>
-       <lastmod>2026-11-12T03:04:22+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/products/wholesale-billing-software</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/products/fmcg-distributor-billing-software</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/products/pharma-distributor-billing-software</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/products/warehouse-inventory-software</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/products/gst-billing-software</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/products/e-invoice-e-way-bill-software</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/products/quotation-invoice-software</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/products/cloud-billing-software</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/products/web-billing-software</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/products/multi-branch-billing-software</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/products/android-billing-app</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/products/owner-mobile-app</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/products/van-sales-billing-app</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/free-retail-billing-software</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/free-gst-billing-software</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/free-billing-software-for-pc</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/free-mobile-billing-software</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.angadii.in/free-billing-software-for-small-business</loc>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/pricing</loc>
-       <lastmod>2026-11-12T03:04:22+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/features</loc>
-       <lastmod>2026-11-12T03:04:11+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/blog</loc>
-       <lastmod>2026-11-12T03:04:18+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/privacy-policy</loc>
-       <lastmod>2026-11-12T05:53:02+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/terms-and-conditions</loc>
-       <lastmod>2026-11-12T03:04:15+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/refund-policy</loc>
-       <lastmod>2026-11-12T03:04:19+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/blog/prepare-your-billing-counter</loc>
-       <lastmod>2026-11-12T05:53:02+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/blog/weekly-stock-count-routine</loc>
-       <lastmod>2026-11-12T05:53:02+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/blog/daily-closing-checklist</loc>
-       <lastmod>2026-11-12T05:53:02+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/blog/organise-product-barcode-list</loc>
-       <lastmod>2026-11-12T05:53:02+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/blog/plan-your-second-shop</loc>
-       <lastmod>2026-11-12T05:53:02+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://www.angadii.in/blog/manage-customer-credit-records</loc>
-       <lastmod>2026-11-12T05:53:02+00:00</lastmod>
+       <lastmod>2026-12-06T06:04:51+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
 </urlset>
