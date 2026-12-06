@@ -816,3 +816,71 @@ a.mega__item:hover .mega__ic { background: linear-gradient(135deg, #063b20, var(
   .why-t__proof { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .why-t__proof div { padding: 0 10px; }
 }
+
+/* Lifetime-free header offer fits inside the existing green tab. */
+.hdr__trial { flex-basis: calc((var(--tab) + 40px) * .7); height: calc(100% - var(--peak)); justify-content: flex-start; white-space: nowrap; font-size: 15px; gap: 6px; padding-left: 4px; padding-right: 48px; }
+.hdr__trial > span { flex-shrink: 0; line-height: 1.2; }
+.hdr__trial svg { width: 18px; }
+.hdr__trial small { font-size: 9px; margin-top: 3px; white-space: nowrap; }
+.mstrip__trial { min-width: 0; max-width: 235px; }
+.mstrip__trial b { font-size: 14px; line-height: 1.2; white-space: nowrap; }
+.mstrip__trial small { font-size: 9px; margin-top: 2px; }
+@media (max-width: 380px) { .mstrip__trial { max-width: 190px; } .mstrip__trial b { font-size: 13px; } }
+
+/* Fit the full navigation between the logo and phone on small desktops. */
+@media (min-width: 1081px) and (max-width: 1239px) {
+  .navbar { gap: 10px; padding-left: 32px; padding-right: 52px; }
+  .navbar > .logo { padding-right: 10px; }
+  .navbar > .logo img { height: 60px; }
+  .nav__list { gap: 8px; padding-left: 0; }
+  .nav__link { font-size: 13px; padding-left: 3px; padding-right: 3px; white-space: nowrap; }
+  .navbar__desktop-login { padding-left: 8px; }
+  .navbar__desktop-label { font-size: 11px; }
+  .navbar__login { min-width: 112px; }
+  .navbar__phone { flex-basis: 235px; padding-left: 48px; gap: 6px; }
+  .navbar__phone .phone-num { font-size: 22px; letter-spacing: 0; }
+  .navbar__phone .phone-ring { width: 32px; height: 32px; }
+}
+
+/* Keep the offer visible on every desktop, with a compact navigation row. */
+@media (min-width: 1081px) and (max-width: 1599px) {
+  .hdr__trial { display: flex; flex: 1 0 190px; font-size: 13px; padding-right: 40px; gap: 4px; }
+  .hdr__trial small { font-size: 8px; }
+  .hdr__card { flex: 3 1 auto; min-width: 0; }
+  .navbar { gap: 10px; padding: 0 40px; clip-path: polygon(62px 0, calc(100% - 62px) 0, calc(100% - 50px) 4px, 100% var(--peak), calc(100% - 48px) 100%, 48px 100%, 0 var(--peak), 50px 4px); }
+  .navbar > .logo { padding-right: 10px; }
+  .navbar > .logo img { height: 60px; }
+  .nav__list { gap: 8px; padding-left: 0; }
+  .nav__link { font-size: 13px; padding: 6px 3px; white-space: nowrap; }
+  .navbar__desktop-login { padding-left: 8px; }
+  .navbar__desktop-label { font-size: 11px; }
+  .navbar__login { min-width: 112px; }
+  .navbar__phone { flex: 1 0 210px; padding-left: 48px; padding-right: 8px; gap: 6px; }
+  .navbar__phone .phone-num { font-size: 22px; letter-spacing: 0; }
+  .navbar__phone .phone-ring { width: 32px; height: 32px; }
+}
+@media (min-width: 1081px) and (max-width: 1199px) {
+  .navbar { gap: 6px; padding: 0 36px; }
+  .navbar > .logo img { height: 48px; }
+  .navbar > .logo { padding-right: 6px; }
+  .nav__list { gap: 3px; }
+  .nav__link { font-size: 12px; padding-left: 2px; padding-right: 2px; }
+  .navbar__desktop-label { font-size: 10px; }
+  .navbar__login { min-width: 100px; padding-left: 8px; padding-right: 8px; }
+  .navbar__phone { flex-basis: 190px; }
+  .navbar__phone .phone-num { font-size: 20px; }
+  .navbar__phone .phone-ring { width: 26px; height: 26px; }
+}
+
+/* Keep the KASSAPOS experience badge visible at laptop and desktop widths. */
+@media (min-width: 1081px) and (max-width: 1599px) {
+  .hdr__trust { display: flex; width: 190px; padding: 0 8px; gap: 7px; font-size: 10px; }
+  .hdr__trust b { font-size: 16px; }
+  .hdr__trust-icon { flex-shrink: 0; width: 28px; height: 28px; font-size: 15px; }
+}
+@media (min-width: 1024px) and (max-width: 1080px) {
+  .hdr { padding-top: 44px; }
+  .hdr__trust { display: flex; width: 100%; height: 44px; justify-content: flex-start; padding: 0 16px; gap: 8px; background: var(--green-dark); font-size: 10px; }
+  .hdr__trust b { font-size: 15px; }
+  .hdr__trust-icon { width: 28px; height: 28px; font-size: 15px; }
+}

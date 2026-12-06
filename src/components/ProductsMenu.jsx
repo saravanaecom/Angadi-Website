@@ -1,23 +1,34 @@
+import FREE_BILLING_PAGES from '../data/freeBillingPages.json'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, ChevronRight } from 'lucide-react'
+import { ArrowRight, ChevronRight, Gift, Store, Receipt, Monitor, Smartphone, Building2 } from 'lucide-react'
 import { CATEGORIES, PRODUCT_COUNT, itemPath } from '../data/products/catalog'
+
+const FREE_ICONS = [Store, Receipt, Monitor, Smartphone, Building2]
+const FREE_MENU_DESCRIPTIONS = {
+  'free-retail-billing-software': ['Manage retail bills and stock.', 'Online, offline or mobile billing.'],
+  'free-gst-billing-software': ['Create GST bills and track taxes.', 'Keep sales records organized.'],
+  'free-billing-software-for-pc': ['Simple desktop billing for shops.', 'Explore free and paid plans.'],
+  'free-mobile-billing-software': ['Manage billing on your phone.', 'Mobile plans at ₹49/month.'],
+  'free-billing-software-for-small-business': ['Easy billing for small businesses.', 'Manage invoices, sales and stock.'],
+}
+const MENU_CATEGORIES = [...CATEGORIES, { id: 'free-billing', title: 'Free Billing Software', icon: Gift, items: FREE_BILLING_PAGES.map((p, i) => ({ ...p, icon: FREE_ICONS[i], to: `/${p.slug}`, menuLines: FREE_MENU_DESCRIPTIONS[p.slug] })) }]
 
 function Item({ p, compact }) {
   const body = (
     <>
       <span className="mega__ic"><p.icon size={compact ? 17 : 20} strokeWidth={1.9} aria-hidden="true" /></span>
-      <span className="mega__txt"><b>{p.short}</b>{!compact && <small>{p.blurb}</small>}</span>
+      <span className="mega__txt"><b>{p.short}</b>{!compact && <small>{p.menuLines ? <>{p.menuLines[0]}<br />{p.menuLines[1]}</> : p.blurb}</small>}</span>
     </>
   )
-  return <Link to={itemPath(p)} className="mega__item">{body}</Link>
+  return <Link to={p.to || itemPath(p)} className="mega__item">{body}</Link>
 }
 
 // Desktop mega menu: categories on the left, shop types of the hovered category on the right.
 // Rendered outside the clipped navbar, so it is positioned against the whole header.
 export function MegaMenu({ open, onEnter, onLeave, onClose }) {
   const [active, setActive] = useState(CATEGORIES[0].id)
-  const cat = CATEGORIES.find((c) => c.id === active)
+  const cat = MENU_CATEGORIES.find((c) => c.id === active)
   return (
     <div
       id="mega-products"
@@ -29,7 +40,7 @@ export function MegaMenu({ open, onEnter, onLeave, onClose }) {
       onKeyDown={(e) => { if (e.key === 'Escape') onClose() }}
     >
       <div className="mega__cats" role="tablist" aria-label="Product categories">
-        {CATEGORIES.map((c) => (
+        {MENU_CATEGORIES.map((c) => (
           <button
             key={c.id}
             type="button"
@@ -59,7 +70,7 @@ export function MegaMenu({ open, onEnter, onLeave, onClose }) {
 export function MobileProducts() {
   return (
     <div className="nav__sub">
-      {CATEGORIES.map((c, i) => (
+      {MENU_CATEGORIES.map((c, i) => (
         <details key={c.id} open={i === 0}>
           <summary><c.icon size={18} aria-hidden="true" /> {c.title}</summary>
           <div className="nav__sub-list">{c.items.map((p) => <Item key={p.slug} p={p} compact />)}</div>

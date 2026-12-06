@@ -5,6 +5,34 @@ import { CATEGORIES, PRODUCT_COUNT, productPath, itemPath } from '../data/produc
 import { SITE_URL, WHATSAPP_LINK } from '../data/site'
 import '../styles/product-page.css'
 import '../styles/products.css'
+import '../styles/home-content.css'
+
+const CARD_PHOTOS = {
+  'supermarket-billing-software': 'supermarket',
+  'grocery-billing-software': 'grocery',
+  'retail-shop-billing-software': 'retail',
+}
+
+const CARD_IMAGES = {
+  'vegetable-fruit-billing-software': 'vegetable-fruits-billing-software',
+  'garments-textile-billing-software': 'garments-textiles-billing-software',
+  'footwear-billing-software': 'footwear-shop-billing-software',
+  'mobile-computer-shop-billing-software': 'mobile-computer-billing-software',
+  'spa-salon-billing-software': 'spa-salon-billing-software',
+  'wholesale-billing-software': 'wholesale-billing-software',
+  'fmcg-distributor-billing-software': 'fmcg-distributor-software',
+  'pharma-distributor-billing-software': 'pharma-distributor-software',
+  'warehouse-inventory-software': 'warehouse-inventory-software',
+  'gst-billing-software': 'gst-billing-software',
+  'e-invoice-e-way-bill-software': 'e-invoice-eway-bill-software',
+  'quotation-invoice-software': 'quotation-invoice-software',
+  'cloud-billing-software': 'cloud-billing-software',
+  'web-billing-software': 'web-based-billing-software',
+  'multi-branch-billing-software': 'multi-branch-billing-software',
+  'android-billing-app': 'android-billing-app',
+  'owner-mobile-app': 'owner-mobile-app',
+  'van-sales-billing-app': 'van-sales-billing-app',
+}
 
 const DESCRIPTION = `Angadi billing software for ${PRODUCT_COUNT}+ business types: supermarket, grocery, textiles, footwear, mobile shop, salon, distribution, GST, cloud and mobile billing.`
 
@@ -21,22 +49,13 @@ export default function Products() {
   return (
     <>
       <Seo title="Billing Software Products for Every Business" description={DESCRIPTION} path="/products" jsonLd={jsonLd} />
-      <section className="pp-hero prd-hero">
-        <div className="container">
-          <nav aria-label="Breadcrumb">
-            <ol className="pp-crumb">
-              <li><Link to="/">Home</Link></li>
-              <li aria-current="page">Products</li>
-            </ol>
-          </nav>
-          <p className="pp-pill">{PRODUCT_COUNT}+ industry-specific solutions</p>
-          <h1>Billing Software <em>Made for Your Business</em></h1>
-          <p className="pp-hero__text">Pick your shop type to see the features, hardware and reports Angadi gives you. Every product works offline, syncs to cloud and comes with Tamil support.</p>
-          <nav className="prd-jump" aria-label="Product categories">
-            {CATEGORIES.map((c) => <a key={c.id} href={`#${c.id}`}><c.icon size={18} aria-hidden="true" /> {c.title}</a>)}
-          </nav>
-        </div>
-      </section>
+      <div id="all-products" className="prd-directory container">
+        <h1>Explore All Billing Software</h1>
+        <p>Find the right solution for your business from {PRODUCT_COUNT}+ products.</p>
+        <nav className="prd-jump" aria-label="Product categories">
+          {CATEGORIES.map((c) => <a key={c.id} href={`#${c.id}`}><c.icon size={18} aria-hidden="true" /> {c.title}</a>)}
+        </nav>
+      </div>
 
       {CATEGORIES.map((c) => (
         <section key={c.id} id={c.id} className="prd-cat" aria-labelledby={`${c.id}-title`}>
@@ -50,12 +69,16 @@ export default function Products() {
               {c.items.map((p) => {
                 const body = (
                   <>
-                    <span className="prd-card__ic"><p.icon size={24} strokeWidth={1.9} aria-hidden="true" /></span>
-                    <span className="prd-card__txt">
+                    {CARD_PHOTOS[p.slug] ? (
+                      <div className={`prd-card__image business-photos__image business-photos__image--${CARD_PHOTOS[p.slug]}`} aria-hidden="true" />
+                    ) : (
+                      <img className="prd-card__image" src={`/images/business/${CARD_IMAGES[p.slug]}.webp`} alt="" loading="lazy" decoding="async" width="720" height="480" />
+                    )}
+                    <div className="prd-card__label">
+                      <p.icon size={24} strokeWidth={1.9} aria-hidden="true" />
                       <h3>{p.short}</h3>
-                      <p>{p.blurb}</p>
-                    </span>
-                    <ArrowRight className="prd-card__go" size={18} aria-hidden="true" />
+                    </div>
+                    <p>{p.blurb}</p>
                   </>
                 )
                 return (

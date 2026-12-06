@@ -1,22 +1,13 @@
 import { Link } from 'react-router-dom'
-import {
-  Store, ShoppingCart, ShoppingBasket, Carrot, Warehouse, Pill,
-  Wrench, Shirt, MonitorSmartphone, LayoutGrid, ChevronRight,
-} from 'lucide-react'
+import { Store, ShoppingCart, ShoppingBasket, Warehouse, ChevronRight } from 'lucide-react'
 import { productPath } from '../../data/products/catalog'
+import '../../styles/home-content.css'
 
-// Cards link to their product page; types without a page yet open the full product list
 const TYPES = [
-  [Store, 'Retail Shops', '#e11d48', productPath('retail-shop-billing-software')],
-  [ShoppingCart, 'Supermarkets', '#2563eb', productPath('supermarket-billing-software')],
-  [ShoppingBasket, 'Grocery Stores', '#f59e0b', productPath('grocery-billing-software')],
-  [Carrot, 'Vegetables & Fruits', '#0f7a3d', productPath('vegetable-fruit-billing-software')],
-  [Warehouse, 'Wholesale', '#0f7a3d', '/products'],
-  [Pill, 'Pharmacy', '#ef4444', '/products'],
-  [Wrench, 'Hardware & Paints', '#f59e0b', '/products'],
-  [Shirt, 'Textiles & Garments', '#db2777', productPath('garments-textile-billing-software')],
-  [MonitorSmartphone, 'Electronics', '#0284c7', productPath('mobile-computer-shop-billing-software')],
-  [LayoutGrid, 'More Businesses', '#64748b', '/products'],
+  [Store, 'Retail', 'retail', productPath('retail-shop-billing-software'), 'Manage product billing, customer invoices, sales and stock for retail shops.'],
+  [ShoppingCart, 'Supermarket', 'supermarket', productPath('supermarket-billing-software'), 'Handle barcode-based billing, product management and inventory tracking.'],
+  [ShoppingBasket, 'Grocery', 'grocery', productPath('grocery-billing-software'), 'Manage customer billing, sales transactions and business reports.'],
+  [Warehouse, 'Wholesale', 'wholesale', '/products', 'Manage invoices, purchases, suppliers and inventory for wholesale operations.'],
 ]
 
 export default function BusinessTypes() {
@@ -24,15 +15,17 @@ export default function BusinessTypes() {
     <section className="section" aria-labelledby="types-title">
       <div className="container">
         <div className="section__head">
-          <h2 id="types-title" className="section__title">Built for Every Type of Business</h2>
+          <h2 id="types-title" className="section__title">Billing Software for Different Business Types</h2>
           <Link to="/products" className="link-more">View All <ChevronRight size={16} /></Link>
         </div>
-        <ul className="types">
-          {TYPES.map(([Icon, label, color, to]) => (
+        <p className="section__sub">Angadi supports billing and inventory management needs across different business categories.</p>
+        <ul className="business-photos">
+          {TYPES.map(([Icon, label, photo, to, description]) => (
             <li key={label}>
-              <Link to={to} className="types__card">
-                <Icon size={34} color={color} strokeWidth={1.8} aria-hidden="true" />
-                <span>{label}</span>
+              <Link to={to} className="business-photos__card">
+                <div className={`business-photos__image business-photos__image--${photo}`} aria-hidden="true" />
+                <div className="business-photos__label"><Icon size={24} aria-hidden="true" /><h3>{label} Billing Software</h3></div>
+                <p>{description}</p>
               </Link>
             </li>
           ))}

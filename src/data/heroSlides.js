@@ -3,9 +3,12 @@
 // export it at those two sizes with the same file names and nothing else needs to change.
 export const HERO_SLIDES = [
   {
-    pill: 'Built on KASSAPOS Experience',
-    title: ['18 Years of Expertise.', 'Smarter Billing.', 'Meet ANGADI.'],
-    text: 'Built on 18 years of KASSAPOS experience and insights from its 10,000+ customers. Simple billing for your business.',
+    pill: 'Lifetime Free Offline Starter',
+    title: ['Free Billing Software for', 'Retail, Supermarket & Grocery & Wholesale Businesses'],
+    compact: true,
+    text: 'Simplify your business operations with Angadi, easy-to-use lifetime free billing software designed for retail shops, supermarkets, grocery and wholesale businesses. Create invoices; manage GST billing, track sales and control inventory from one convenient platform. The Starter package is free for a lifetime for offline billing, with no trial expiry, no credit card requirement and no automatic payment.',
+    secondaryText: 'Whether you need online billing, offline billing or mobile billing, Angadi helps you manage your daily business activities with flexibility.',
+    cta: 'Start Free – Lifetime Free',
     points: ['Barcode & quick item search', 'Thermal & A4 bill print', 'Daily sales & profit report', 'Low stock alerts'],
     image: 'retail-shop-plan',
     alt: 'Retail shop owner billing a customer at the counter with Angadi billing software, barcode scanner and receipt printer',

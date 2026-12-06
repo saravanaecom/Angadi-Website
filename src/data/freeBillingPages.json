@@ -1,0 +1,972 @@
+[
+  {
+    "slug": "free-retail-billing-software",
+    "short": "Free Retail Billing Software",
+    "image": "retail-shop-billing",
+    "intro": [
+      "Running a retail shop requires efficient billing, accurate stock management and organized sales records. Angadi offers easy-to-use Free Retail Billing Software to help shop owners manage everyday business activities.",
+      "From generating customer bills and managing products to monitoring stock and reviewing sales reports, Angadi helps simplify retail operations.",
+      "Whether you operate a grocery shop, supermarket, garments store, footwear shop, electronics store or general retail business, explore Angadi's flexible billing solutions with online, offline and mobile app support."
+    ],
+    "sections": [
+      {
+        "title": "Features of Angadi Retail Billing Software",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Manage your daily retail operations with billing and inventory management features designed for shop owners."
+          },
+          {
+            "type": "heading",
+            "text": "Key retail billing features:"
+          },
+          {
+            "type": "item",
+            "text": "POS billing and invoice generation."
+          },
+          {
+            "type": "item",
+            "text": "GST invoice generation and tax calculations."
+          },
+          {
+            "type": "item",
+            "text": "Product and inventory management."
+          },
+          {
+            "type": "item",
+            "text": "Barcode scanning support."
+          },
+          {
+            "type": "item",
+            "text": "Thermal printer compatibility."
+          },
+          {
+            "type": "item",
+            "text": "Customer and supplier management."
+          },
+          {
+            "type": "item",
+            "text": "Sales, expense and profit reports."
+          },
+          {
+            "type": "item",
+            "text": "Purchase management and stock alerts."
+          }
+        ]
+      },
+      {
+        "title": "Online Retail Billing Software for Shops",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Manage retail billing through Angadi's online billing option. Keep your product information, customer details and business transactions organized through the supported online setup."
+          },
+          {
+            "type": "heading",
+            "text": "Online retail billing features:"
+          },
+          {
+            "type": "item",
+            "text": "Generate retail bills online."
+          },
+          {
+            "type": "item",
+            "text": "Manage customer and product details."
+          },
+          {
+            "type": "item",
+            "text": "Maintain sales and purchase records."
+          },
+          {
+            "type": "item",
+            "text": "Access billing and business reports."
+          },
+          {
+            "type": "item",
+            "text": "Manage inventory information."
+          }
+        ]
+      },
+      {
+        "title": "Offline Retail Billing Software – Bill Without Internet",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Keep your daily shop billing operations running even when internet connectivity is unavailable. Angadi supports offline billing, allowing retailers to generate invoices and manage everyday billing activities without an active internet connection."
+          },
+          {
+            "type": "paragraph",
+            "text": "Supported data can be synchronised between PC and mobile when connectivity is restored."
+          },
+          {
+            "type": "heading",
+            "text": "Offline billing features:"
+          },
+          {
+            "type": "item",
+            "text": "Generate customer bills without internet."
+          },
+          {
+            "type": "item",
+            "text": "Continue daily retail billing operations."
+          },
+          {
+            "type": "item",
+            "text": "Maintain product and transaction information."
+          },
+          {
+            "type": "item",
+            "text": "Synchronise supported data when connectivity returns."
+          },
+          {
+            "type": "item",
+            "text": "Manage shop billing activities with flexibility."
+          }
+        ]
+      },
+      {
+        "title": "Retail Billing Mobile App for Easy Billing",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Manage your retail billing activities conveniently using the Angadi mobile app. Generate invoices, handle mobile GST billing and access essential billing functions directly from your smartphone."
+          },
+          {
+            "type": "paragraph",
+            "text": "The mobile app can operate independently without requiring a PC setup, with PC and mobile synchronisation supported."
+          },
+          {
+            "type": "heading",
+            "text": "Mobile app features:"
+          },
+          {
+            "type": "item",
+            "text": "Generate customer invoices from mobile."
+          },
+          {
+            "type": "item",
+            "text": "Create GST bills and calculate taxes."
+          },
+          {
+            "type": "item",
+            "text": "Manage billing independently on mobile."
+          },
+          {
+            "type": "item",
+            "text": "Access essential billing functions."
+          },
+          {
+            "type": "item",
+            "text": "Synchronise supported data between PC and mobile."
+          }
+        ]
+      },
+      {
+        "title": "Retail Billing Software for Different Types of Shops",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Angadi retail billing software is designed to support different shop categories and their billing requirements."
+          },
+          {
+            "type": "heading",
+            "text": "Grocery Shops and Supermarkets"
+          },
+          {
+            "type": "paragraph",
+            "text": "Manage product billing, barcode scanning, sales and stock information."
+          },
+          {
+            "type": "heading",
+            "text": "Garments and Textile Shops"
+          },
+          {
+            "type": "paragraph",
+            "text": "Organize product details, customer billing and retail transactions."
+          },
+          {
+            "type": "heading",
+            "text": "Footwear Shops"
+          },
+          {
+            "type": "paragraph",
+            "text": "Simplify product billing and manage sales records."
+          },
+          {
+            "type": "heading",
+            "text": "Mobile and Electronics Shops"
+          },
+          {
+            "type": "paragraph",
+            "text": "Manage customer invoices, product records and billing transactions."
+          },
+          {
+            "type": "heading",
+            "text": "Fruits and Vegetable Shops"
+          },
+          {
+            "type": "paragraph",
+            "text": "Organize product billing and daily sales records."
+          }
+        ]
+      },
+      {
+        "title": "Manage Retail Billing and Inventory More Efficiently",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Angadi helps retailers organize product and transaction information through its billing and inventory management functions."
+          },
+          {
+            "type": "heading",
+            "text": "Inventory management capabilities:"
+          },
+          {
+            "type": "item",
+            "text": "Manage product details."
+          },
+          {
+            "type": "item",
+            "text": "Monitor available stock."
+          },
+          {
+            "type": "item",
+            "text": "Receive stock alerts."
+          },
+          {
+            "type": "item",
+            "text": "Manage purchases."
+          },
+          {
+            "type": "item",
+            "text": "Maintain customer and supplier information."
+          },
+          {
+            "type": "item",
+            "text": "Review sales, expenses and profit reports."
+          }
+        ]
+      },
+      {
+        "title": "Affordable Retail Billing Software Packages",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Choose a suitable billing package based on your retail business requirements."
+          }
+        ]
+      },
+      {
+        "title": "Why Choose Angadi Retail Billing Software?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Angadi brings billing, invoicing and inventory management together to help retailers simplify everyday shop operations."
+          },
+          {
+            "type": "item",
+            "text": "Lifetime-free software option."
+          },
+          {
+            "type": "item",
+            "text": "Online and offline billing support."
+          },
+          {
+            "type": "item",
+            "text": "Mobile billing app."
+          },
+          {
+            "type": "item",
+            "text": "GST invoice generation."
+          },
+          {
+            "type": "item",
+            "text": "Barcode scanning and thermal printer support."
+          },
+          {
+            "type": "item",
+            "text": "Product and inventory management."
+          },
+          {
+            "type": "item",
+            "text": "PC and mobile synchronisation."
+          },
+          {
+            "type": "item",
+            "text": "Sales and business reports."
+          }
+        ]
+      },
+      {
+        "title": "Improve Your Retail Business with Angadi",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Spend less time managing manual billing and more time serving your customers. Choose Angadi retail billing software to organize invoices, inventory and sales transactions with online, offline and mobile billing options."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "Is Angadi suitable for retail shops?",
+        "Yes. Angadi provides billing and inventory management features for retail shops and different types of businesses."
+      ],
+      [
+        "Does Angadi support online and offline retail billing?",
+        "Yes. Angadi supports online and offline billing, helping retailers manage billing activities even without an active internet connection."
+      ],
+      [
+        "Does Angadi provide a retail billing mobile app?",
+        "Yes. Angadi offers a mobile app for invoice generation and mobile GST billing. It can operate independently without requiring a PC setup."
+      ],
+      [
+        "Does Angadi support barcode billing?",
+        "Yes. Angadi supports barcode scanning for retail billing operations."
+      ],
+      [
+        "Can I manage retail inventory using Angadi?",
+        "Yes. Angadi supports product and inventory management, stock alerts and purchase management."
+      ],
+      [
+        "Can Angadi print retail bills?",
+        "Angadi supports thermal printer compatibility. Check the supported printer models and device compatibility before selecting a printer."
+      ],
+      [
+        "Is Angadi retail billing software free?",
+        "Angadi offers a lifetime-free software option, along with separate offline, online and mobile packages."
+      ]
+    ],
+    "title": "Free Retail Billing Software for Shops – Online, Offline & Mobile App",
+    "description": "Manage retail billing, sales and inventory with Angadi free retail billing software. Generate bills online, offline and through a mobile app. Explore plans.",
+    "heading": "Free Retail Billing Software for Shops and Retail Businesses"
+  },
+  {
+    "slug": "free-gst-billing-software",
+    "short": "Free GST Billing Software",
+    "image": "gst-invoice-billing",
+    "intro": [
+      "Managing GST invoices, tax calculations and daily business transactions can become challenging when billing is handled manually. Angadi offers easy-to-use Free GST Billing Software that helps businesses create GST invoices, manage sales and organize billing activities.",
+      "With online billing, offline billing and mobile app support, Angadi gives businesses flexible ways to manage their billing operations. Whether you run a retail shop, supermarket, wholesale business or small enterprise, you can choose a billing option that suits your requirements."
+    ],
+    "sections": [
+      {
+        "title": "Simplify Your GST Billing with Angadi",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use Angadi GST billing software to simplify invoice generation, tax calculations and sales record management. Reduce repetitive manual work and manage your business billing through a convenient platform."
+          },
+          {
+            "type": "heading",
+            "text": "Key capabilities include:"
+          },
+          {
+            "type": "item",
+            "text": "GST invoice generation."
+          },
+          {
+            "type": "item",
+            "text": "CGST, SGST and IGST calculations."
+          },
+          {
+            "type": "item",
+            "text": "HSN/SAC code support."
+          },
+          {
+            "type": "item",
+            "text": "Customer and supplier details."
+          },
+          {
+            "type": "item",
+            "text": "Sales and purchase records."
+          },
+          {
+            "type": "item",
+            "text": "GST-related sales reports."
+          },
+          {
+            "type": "item",
+            "text": "Digital invoice management."
+          }
+        ]
+      },
+      {
+        "title": "Online GST Billing Software for Easy Business Management",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Manage your billing activities through Angadi's online billing option. Access your billing operations using the supported online setup and keep your business transactions organized."
+          },
+          {
+            "type": "heading",
+            "text": "Online billing features:"
+          },
+          {
+            "type": "item",
+            "text": "Generate GST invoices online."
+          },
+          {
+            "type": "item",
+            "text": "Manage product and customer information."
+          },
+          {
+            "type": "item",
+            "text": "Maintain sales and purchase records."
+          },
+          {
+            "type": "item",
+            "text": "Access billing and business reports."
+          },
+          {
+            "type": "item",
+            "text": "Manage inventory and stock information."
+          }
+        ]
+      },
+      {
+        "title": "Offline GST Billing Software – Continue Billing Without Internet",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Internet connectivity should not interrupt your everyday billing activities. Angadi supports offline billing, helping businesses generate invoices and continue their billing operations without an active internet connection."
+          },
+          {
+            "type": "item",
+            "text": "When connectivity is restored, supported data can be synchronised between PC and mobile."
+          },
+          {
+            "type": "heading",
+            "text": "Offline billing features:"
+          },
+          {
+            "type": "item",
+            "text": "Generate invoices without an active internet connection."
+          },
+          {
+            "type": "item",
+            "text": "Continue daily billing operations."
+          },
+          {
+            "type": "item",
+            "text": "Maintain product and transaction information."
+          },
+          {
+            "type": "item",
+            "text": "Synchronise supported data when connectivity returns."
+          },
+          {
+            "type": "item",
+            "text": "Use offline billing for everyday shop operations."
+          }
+        ]
+      },
+      {
+        "title": "GST Billing Mobile App for Billing on the Go",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Manage your billing activities conveniently using the Angadi mobile app. Generate invoices, handle GST billing and access important billing functions directly from your mobile device."
+          },
+          {
+            "type": "paragraph",
+            "text": "The mobile app can operate independently without requiring a PC setup, with PC and mobile synchronisation supported."
+          },
+          {
+            "type": "heading",
+            "text": "Mobile app features:"
+          },
+          {
+            "type": "item",
+            "text": "Generate customer invoices from mobile."
+          },
+          {
+            "type": "item",
+            "text": "Create GST bills and calculate taxes."
+          },
+          {
+            "type": "item",
+            "text": "Manage mobile billing independently."
+          },
+          {
+            "type": "item",
+            "text": "Access essential business billing functions."
+          },
+          {
+            "type": "item",
+            "text": "Synchronise supported data between PC and mobile."
+          }
+        ]
+      },
+      {
+        "title": "Benefits of Using Free GST Billing Software",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Angadi helps businesses simplify billing and maintain better control over daily transactions."
+          },
+          {
+            "type": "item",
+            "text": "Easy GST invoicing: Generate digital GST invoices for business transactions."
+          },
+          {
+            "type": "item",
+            "text": "Tax calculations: Manage applicable CGST, SGST and IGST calculations."
+          },
+          {
+            "type": "item",
+            "text": "Organized records: Maintain customer, supplier, sales and purchase details."
+          },
+          {
+            "type": "item",
+            "text": "Flexible billing: Choose online, offline or mobile billing options."
+          },
+          {
+            "type": "item",
+            "text": "Inventory management: Manage products, stock alerts and purchases."
+          },
+          {
+            "type": "item",
+            "text": "Business reporting: Review sales, expenses and profit reports."
+          }
+        ]
+      },
+      {
+        "title": "Affordable GST Billing Software Packages",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Start with the lifetime-free software option or select a suitable package based on your business requirements."
+          }
+        ]
+      },
+      {
+        "title": "Who Can Use Angadi GST Billing Software?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Angadi GST billing software is suitable for businesses that need convenient invoicing, tax calculations and inventory management."
+          },
+          {
+            "type": "item",
+            "text": "Retail shops"
+          },
+          {
+            "type": "item",
+            "text": "Supermarkets and grocery shops"
+          },
+          {
+            "type": "item",
+            "text": "Textile and garment stores"
+          },
+          {
+            "type": "item",
+            "text": "Electronics and mobile shops"
+          },
+          {
+            "type": "item",
+            "text": "Grocery"
+          },
+          {
+            "type": "item",
+            "text": "Wholesale businesses"
+          },
+          {
+            "type": "item",
+            "text": "Small businesses and enterprises"
+          }
+        ]
+      },
+      {
+        "title": "Why Choose Angadi GST Billing Software?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Angadi brings essential billing and business management functions together in one solution. With online, offline and mobile billing options, businesses can select a suitable way to manage their daily transactions."
+          },
+          {
+            "type": "item",
+            "text": "Lifetime-free software option."
+          },
+          {
+            "type": "item",
+            "text": "Online and offline billing support."
+          },
+          {
+            "type": "item",
+            "text": "Mobile GST invoice generation."
+          },
+          {
+            "type": "item",
+            "text": "PC and mobile data synchronisation."
+          },
+          {
+            "type": "item",
+            "text": "GST invoice generation and tax calculations."
+          },
+          {
+            "type": "item",
+            "text": "Barcode scanning and thermal printer support."
+          },
+          {
+            "type": "item",
+            "text": "Inventory, purchase and stock management."
+          },
+          {
+            "type": "item",
+            "text": "Sales, expense and profit reports."
+          }
+        ]
+      },
+      {
+        "title": "Simplify Your GST Billing Today",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Make your daily invoicing and business transactions easier with Angadi. Explore lifetime-free GST billing software and flexible online, offline and mobile packages for your business."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "Does Angadi support GST invoice generation?",
+        "Yes. Angadi supports GST invoice generation and tax calculations for business billing."
+      ],
+      [
+        "Does Angadi calculate CGST, SGST and IGST?",
+        "Angadi supports CGST, SGST and IGST calculations. Businesses should configure the applicable tax details according to their transactions."
+      ],
+      [
+        "Can I use Angadi GST billing software offline?",
+        "Yes. Angadi supports offline billing, allowing businesses to continue billing without an active internet connection. Supported data can be synchronised when connectivity is restored."
+      ],
+      [
+        "Does Angadi offer an online GST billing option?",
+        "Yes. Angadi offers an online billing package for businesses that want to manage billing through its supported online setup."
+      ],
+      [
+        "Does Angadi have a GST billing mobile app?",
+        "Yes. The Angadi mobile app supports invoice generation and mobile GST billing. It can operate independently without requiring a PC setup."
+      ],
+      [
+        "Can I synchronise billing data between PC and mobile?",
+        "Yes. Angadi supports PC and mobile data synchronisation."
+      ],
+      [
+        "Is Angadi GST billing software free?",
+        "Angadi offers a lifetime-free software option. Additional offline, online and mobile packages are also available at their respective prices."
+      ],
+      [
+        "Does GST billing software guarantee GST compliance?",
+        "No. Using billing software does not automatically guarantee tax compliance. Businesses should verify invoice requirements, tax settings and filing obligations under current GST rules."
+      ]
+    ],
+    "title": "Free GST Billing Software with Online, Offline & Mobile App",
+    "description": "Get Angadi Free GST billing software for online, offline and mobile billing. Generate GST invoices, calculate taxes and manage sales and inventory with ease. Explore plans.",
+    "heading": "Lifetime Free GST Billing Software for Indian Businesses"
+  },
+  {
+    "slug": "free-billing-software-for-pc",
+    "short": "Free Billing Software for PC",
+    "image": "billing-product",
+    "intro": [
+      "Looking for billing software for your PC to manage your shop or business? Angadi offers a billing solution designed to make everyday business operations easier. Manage product billing, customer invoices and sales transactions through a desktop billing workflow. Whether you operate a retail shop, supermarket, grocery store or wholesale business, explore Angadi's desktop and other package options."
+    ],
+    "sections": [
+      {
+        "title": "Benefits of Using Billing Software on Your PC",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Desktop billing helps organize product and customer records, invoices, sales, purchases, inventory and business reports. Contact Angadi to choose the functions and setup that suit your business."
+          }
+        ]
+      },
+      {
+        "title": "Offline Billing Software for PC",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The offline package starts at ₹1,999. Contact Angadi for supported Windows versions, installation requirements, licence terms and guidance on activation, backups and updates."
+          }
+        ]
+      },
+      {
+        "title": "Online Billing and Connected Workflows",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The online package is ₹199 per month. Ask our team which connected workflows, devices and remote access options are included in your selected package."
+          }
+        ]
+      },
+      {
+        "title": "Angadi Billing Software Pricing for PC",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Compare the lifetime-free offline Starter option with the paid offline, online and mobile packages below."
+          }
+        ]
+      },
+      {
+        "title": "Get Started with Angadi PC Billing Software",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Review device compatibility and package inclusions, then contact Angadi for setup guidance or a product demonstration."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "Does Angadi work on Windows PC?",
+        "Contact Angadi for supported Windows versions and minimum system requirements before installation."
+      ],
+      [
+        "Does the offline package work without internet?",
+        "An offline billing package is available. Ask our team about connectivity requirements for activation, updates and backups."
+      ],
+      [
+        "Can I print bills using a thermal printer?",
+        "Contact our team to check your printer model, connection type and receipt format."
+      ],
+      [
+        "Is a download available?",
+        "Contact Angadi for the official installer and setup guidance for your device."
+      ]
+    ],
+    "title": "Free Billing Software for PC & Windows",
+    "description": "Manage invoices, GST billing, inventory and sales with Angadi billing software for PC. Explore the lifetime-free option and affordable offline and online packages.",
+    "heading": "Free Billing Software for PC – Easy Desktop Billing Solution"
+  },
+  {
+    "slug": "free-mobile-billing-software",
+    "short": "Free Mobile Billing Software",
+    "image": "mobile-computer-billing",
+    "intro": [
+      "Managing business activity does not always require sitting in front of a computer. A mobile billing application can help business owners access supported billing information and manage selected tasks using a smartphone. Angadi offers a mobile app package listed at ₹49 per month. Explore the app's supported features, device compatibility and package terms before subscribing."
+    ],
+    "sections": [
+      {
+        "title": "Benefits of Mobile Billing Software",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Mobile billing helps shop owners handle supported business tasks away from the counter. Ask our team about the features included in your mobile package."
+          }
+        ]
+      },
+      {
+        "title": "Manage Supported Business Tasks with Angadi",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Choose a mobile setup that fits your daily billing needs. Contact Angadi to review invoice, sales, stock and reporting options and how the app connects with other packages."
+          }
+        ]
+      },
+      {
+        "title": "Affordable Mobile Billing App Pricing",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The mobile app is ₹49 per month. The lifetime-free option is the offline Starter software. Contact Angadi for mobile subscription inclusions, taxes and renewal terms."
+          }
+        ]
+      },
+      {
+        "title": "Who Can Use a Mobile Billing App?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A mobile billing app may be useful for shop owners, retailers, wholesalers and small-business operators who need access to supported business information away from the billing counter."
+          }
+        ]
+      },
+      {
+        "title": "Explore Angadi Mobile Billing",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Review supported devices and app features, then contact Angadi for the official app listing and subscription details."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "Is Angadi available as a mobile app?",
+        "Angadi offers a mobile app package. Contact our team for the official app listing and setup guidance."
+      ],
+      [
+        "What is the mobile app price?",
+        "The mobile app is ₹49 per month. Contact Angadi for taxes, renewal terms and package requirements."
+      ],
+      [
+        "Does the mobile app work on Android and iOS?",
+        "Check supported platforms, operating-system versions and device requirements with Angadi before subscribing."
+      ],
+      [
+        "Can I monitor sales from my phone?",
+        "Ask our team which sales information and reports are included in your mobile package."
+      ]
+    ],
+    "title": "Free Mobile Billing Software & Billing App",
+    "description": "Manage business billing from your smartphone with Angadi mobile billing software. Explore supported mobile features and the affordable app package at ₹49 per month.",
+    "heading": "Free Mobile Billing Software for Shop Owners and Businesses"
+  },
+  {
+    "slug": "free-billing-software-for-small-business",
+    "short": "Free Billing Software for Small Business",
+    "image": "retail-shop-plan",
+    "intro": [
+      "Small businesses need simple and affordable tools to manage everyday operations. Angadi offers Free Billing Software for Small Business to help manage invoices, sales, products and inventory.",
+      "Whether you run a retail shop, grocery store, wholesale business or startup, Angadi provides flexible online, offline and mobile billing options to support your business requirements."
+    ],
+    "sections": [
+      {
+        "title": "Why Small Businesses Use Billing Software",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Angadi helps small businesses simplify daily billing and organize business transactions."
+          },
+          {
+            "type": "paragraph",
+            "text": "Key features include:"
+          },
+          {
+            "type": "item",
+            "text": "Invoice generation and GST billing."
+          },
+          {
+            "type": "item",
+            "text": "Sales and purchase records."
+          },
+          {
+            "type": "item",
+            "text": "Product and inventory management."
+          },
+          {
+            "type": "item",
+            "text": "Customer and supplier management."
+          },
+          {
+            "type": "item",
+            "text": "Stock alerts and purchase management."
+          },
+          {
+            "type": "item",
+            "text": "Sales, expense and profit reports."
+          }
+        ]
+      },
+      {
+        "title": "Online Billing Software for Small Businesses",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Manage your business billing through Angadi's online billing option. Generate invoices, maintain customer records and organize sales transactions using the supported online setup."
+          }
+        ]
+      },
+      {
+        "title": "Offline Billing Software for Small Shops",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Continue your daily billing activities even without an active internet connection. Angadi supports offline invoice generation and billing operations, with supported data synchronisation when connectivity returns."
+          }
+        ]
+      },
+      {
+        "title": "Mobile Billing App for Small Business Owners",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Manage billing directly from your smartphone with the Angadi mobile app. Generate invoices, create GST bills and handle mobile billing independently without requiring a PC setup. PC and mobile data synchronisation is also supported."
+          }
+        ]
+      },
+      {
+        "title": "Simple Billing for Small Shops and Startups",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Angadi billing solutions can support different small business categories, including:"
+          },
+          {
+            "type": "item",
+            "text": "Grocery and retail shops."
+          },
+          {
+            "type": "item",
+            "text": "Textile and garment stores."
+          },
+          {
+            "type": "item",
+            "text": "Mobile and electronics shops."
+          },
+          {
+            "type": "item",
+            "text": "Supermarkets."
+          },
+          {
+            "type": "item",
+            "text": "Wholesale businesses."
+          },
+          {
+            "type": "paragraph",
+            "text": "Startups and growing businesses."
+          }
+        ]
+      },
+      {
+        "title": "Affordable Billing Software for Small Business Owners",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Choose a package based on your business requirements."
+          }
+        ]
+      },
+      {
+        "title": "Start Your Business Billing Journey with Angadi",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Simplify your daily invoices, sales and inventory management with Angadi. Explore lifetime-free software and affordable online, offline and mobile billing options for your small business."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      [
+        "Is Angadi suitable for small businesses?",
+        "Yes. Angadi offers billing and inventory management options for small shops and growing businesses."
+      ],
+      [
+        "Is there a lifetime-free billing software option?",
+        "Yes. Angadi offers a lifetime-free software option. Check the included features and usage conditions."
+      ],
+      [
+        "Can I use Angadi online and offline?",
+        "Yes. Angadi supports online and offline billing, with data synchronisation when connectivity is restored."
+      ],
+      [
+        "Does Angadi provide a mobile billing app?",
+        "Yes. The mobile app supports invoice generation and GST billing and can operate independently without requiring a PC setup."
+      ],
+      [
+        "What are the prices of Angadi billing packages?",
+        "The lifetime-free option is ₹0, the offline package starts at ₹1,999, the online package costs ₹199 per month and the mobile app costs ₹49 per month."
+      ]
+    ],
+    "title": "Free Billing Software for Small Business",
+    "description": "Simplify invoicing, sales and inventory with Angadi free billing software for small businesses. Manage billing online, offline and through a mobile app. Explore plans.",
+    "heading": "Free Billing Software for Small Businesses in India"
+  }
+]

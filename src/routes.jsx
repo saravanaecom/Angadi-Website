@@ -1,3 +1,4 @@
+import FREE_BILLING_PAGES from './data/freeBillingPages.json'
 import Layout from './components/Layout'
 import Home from './pages/Home'
 import { PRODUCTS } from './data/products/catalog'
@@ -18,6 +19,7 @@ export const routes = [
       { path: 'product', lazy: () => import('./pages/Product').then(page()) },
       { path: 'products', lazy: () => import('./pages/Products').then(page()) },
       ...PRODUCTS.map((p) => ({ path: `products/${p.slug}`, lazy: () => import('./pages/ProductPage').then(page({ product: p })) })),
+      ...FREE_BILLING_PAGES.map((product) => ({ path: product.slug, lazy: () => import('./pages/FreeBillingPage.jsx').then(page({ product })) })),
       { path: 'pricing', lazy: () => import('./pages/Pricing').then(page()) },
       { path: 'features', lazy: () => import('./pages/Features').then(page()) },
       { path: 'blog', lazy: () => import('./pages/Blog').then(page()) },
@@ -30,3 +32,4 @@ export const routes = [
     ],
   },
 ]
+

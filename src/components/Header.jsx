@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { Menu, X, Phone, Download, House, User, Package, Tag, LayoutGrid, Newspaper, Mail, ArrowRight } from 'lucide-react'
+import { Menu, X, Phone, Download, House, User, Package, Tag, LayoutGrid, Newspaper, Mail } from 'lucide-react'
 import Logo from './Logo'
 import SocialIcons from './SocialIcons'
 import GoogleRating from './GoogleRating'
@@ -113,14 +113,13 @@ export default function Header() {
           <span className="phone-num">{PHONE_DISPLAY}</span>
         </a>
         <Link to="/contact-us" className="mstrip__trial">
-          <b>30 Days Free Trial</b>
-          <small>No Credit Card Needed</small>
+          <b>Lifetime Free<br />Billing Software</b>
+          <small>No CreditCard, No Auto UPI</small>
         </Link>
       </div>
 
       <div className="hdr">
         <div className="topbar">
-          <p className="topbar__powered">Powered By <strong>KassaPOS Software Solutions</strong></p>
           <div className="topbar__follow">
             <span>Follow Us :</span>
             <SocialIcons />
@@ -143,8 +142,7 @@ export default function Header() {
         <div className="hdr__nav">
           <Link to="/contact-us" className="hdr__trial">
             <GiftIcon />
-            <span>14 Days Free Trial<small>No credit card needed</small></span>
-            <ArrowRight size={20} aria-hidden="true" />
+            <span>Lifetime Free<br />Billing Software<small>No CreditCard, No Auto UPI</small></span>
           </Link>
           <div className="hdr__card">
             <div className="navbar">

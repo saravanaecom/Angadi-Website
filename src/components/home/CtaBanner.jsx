@@ -13,15 +13,15 @@ export default function CtaBanner() {
     <section className="section cta" aria-labelledby="cta-title">
       <div className="container cta__inner">
         <div>
-          <h2 id="cta-title" className="section__title">Start Your Free Trial Today</h2>
+          <h2 id="cta-title" className="section__title">Simplify Your Business Billing with Angadi</h2>
           <p className="section__sub">
-            Angadi.
+            Make billing, invoicing and inventory management easier with Angadi. Explore online, offline and mobile billing solutions for your business.
           </p>
           <div className="btn-row">
             <Link to="/contact-us" className="btn btn--primary btn--lg">
-              Free Trial (14 Days) <ArrowRight size={18} />
+              Start Free – Lifetime Free <ArrowRight size={18} />
             </Link>
-            <Link to="/contact-us" className="btn btn--outline btn--lg">Book a Demo</Link>
+            <Link to="/contact-us" className="btn btn--outline btn--lg">Contact Us</Link>
           </div>
         </div>
         <ul className="perks">

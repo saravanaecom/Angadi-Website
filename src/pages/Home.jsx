@@ -1,10 +1,12 @@
+import PricingCards from '../components/PricingCards'
 import Seo from '../components/Seo'
 import Hero from '../components/home/Hero'
 import BusinessTypes from '../components/home/BusinessTypes'
+import { BillingDetails } from '../components/home/BillingContent'
 import { WhyTrust, WhyChoose } from '../components/home/WhyAngadi'
 import HomeFaq from '../components/home/HomeFaq'
 import { HOME_FAQS } from '../data/homeFaq'
-import Trusted from '../components/home/Trusted'
+
 import CtaBanner from '../components/home/CtaBanner'
 import { PHONE, SITE_URL } from '../data/site'
 
@@ -14,7 +16,7 @@ const appLd = {
   applicationCategory: 'BusinessApplication',
   operatingSystem: 'Windows, macOS, Web, Android, iOS',
   url: SITE_URL,
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR', description: '14-day free trial' },
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR', description: 'Lifetime free offline Starter package. Online billing and additional services are available through separate paid packages.' },
   publisher: {
     '@type': 'Organization',
     name: 'Angadi',
@@ -35,8 +37,8 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Billing Software for Retail, Supermarket & Restaurant"
-        description="Angadi is fast, easy GST billing software for retail shops, supermarkets, restaurants and wholesale. Works offline, online or hybrid. Start your 14-day free trial."
+        title="Free Billing Software for Retail, Supermarket, Grocery & Wholesale Businesses"
+        description="Angadi offers free offline Starter billing software for retail shops, supermarkets, grocery and wholesale businesses. Explore online, offline and mobile billing."
         path="/"
         jsonLd={jsonLd}
       />
@@ -44,8 +46,10 @@ export default function Home() {
       <BusinessTypes />
       <WhyTrust />
       <WhyChoose />
+      <BillingDetails />
+      <PricingCards />
       <HomeFaq />
-      <Trusted />
+
       <CtaBanner />
     </>
   )

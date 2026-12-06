@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, Check } from 'lucide-react'
 import HeroHighlights from './HeroHighlights'
+import '../../styles/home-content.css'
 import { HERO_SLIDES, HERO_SIZES, heroSrc, heroSrcSet } from '../../data/heroSlides'
 
 const AUTOPLAY_MS = 6000
@@ -58,28 +59,29 @@ export default function Hero() {
             return (
               <div
                 key={sl.pill}
-                className={`hero__content${active ? ' is-active' : ''}${active && moved ? ' hero__slide' : ''}`}
+                className={`hero__content${sl.compact ? ' hero__content--compact' : ''}${active ? ' is-active' : ''}${active && moved ? ' hero__slide' : ''}`}
                 aria-hidden={!active}
                 inert={!active}
               >
                 <p className="pill">{sl.pill}</p>
                 <Title className="hero__title">
-                  {sl.title[0]}<br />
+                  {sl.compact ? <>{sl.title[0]} <span>{sl.title[1]}</span></> : <>{sl.title[0]}<br />
                   {sl.title[1]}<br />
-                  <span>{sl.title[2]}</span>
+                  <span>{sl.title[2]}</span></>}
                 </Title>
                 <p className="hero__text">{sl.text}</p>
+                {sl.secondaryText && <p className="hero__text">{sl.secondaryText}</p>}
                 <div className="btn-row">
                   <Link to="/contact-us" className="btn btn--primary btn--lg">
-                    Free Trial (14 Days) <ArrowRight size={18} />
+                    {sl.cta || 'Free Trial (14 Days)'} <ArrowRight size={18} />
                   </Link>
-                  <Link to="/contact-us" className="btn btn--outline btn--lg">Book a Live Demo</Link>
+                  {!sl.compact && <Link to="/contact-us" className="btn btn--outline btn--lg">Book a Live Demo</Link>}
                 </div>
-                <ul className="hero__points">
+                {!sl.compact && <ul className="hero__points">
                   {sl.points.map((p) => (
                     <li key={p}><Check size={16} /> {p}</li>
                   ))}
-                </ul>
+                </ul>}
               </div>
             )
           })}
