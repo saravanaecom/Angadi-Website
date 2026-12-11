@@ -2,10 +2,11 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { Menu, X, Phone, Download, House, User, Package, Tag, LayoutGrid, Newspaper, Mail } from 'lucide-react'
 import Logo from './Logo'
+import DownloadLink from './DownloadLink'
 import SocialIcons from './SocialIcons'
 import GoogleRating from './GoogleRating'
 import { MegaMenu, MobileProducts } from './ProductsMenu'
-import { NAV_LINKS, PHONE_DISPLAY, PHONE_LINK, DOWNLOAD_LINK, LOGIN_LINK, getMobileAppLink, getMobileAppStore } from '../data/site'
+import { NAV_LINKS, PHONE_DISPLAY, PHONE_LINK, DOWNLOAD_LINK, ANDROID_APP_LINK, LOGIN_LINK, getMobileAppLink, getMobileAppStore } from '../data/site'
 
 const NAV_ICONS = {
   '/': House,
@@ -63,8 +64,8 @@ function AppStoreIcon() {
 function OsText() {
   return (
     <>
-      <span className="os os--desktop">Windows &amp; Mac</span>
-      <span className="os os--mobile">Android &amp; iOS</span>
+      <span className="os os--desktop">Windows</span>
+      <span className="os os--mobile">Windows EXE</span>
     </>
   )
 }
@@ -133,10 +134,10 @@ export default function Header() {
         </p>
 
         <div className="hdr__download">
-          <a href={DOWNLOAD_LINK} className="dl-btn">
+          <DownloadLink className="dl-btn">
             <span className="dl-btn__icon"><Download size={17} strokeWidth={2.6} aria-hidden="true" /></span>
             <span><b>Download</b> <OsText /></span>
-          </a>
+          </DownloadLink>
         </div>
 
         <div className="hdr__nav">
@@ -174,7 +175,8 @@ export default function Header() {
                   })}
                 </ul>
                 <div className="nav__mobile-extra">
-                  <a href={DOWNLOAD_LINK} className="btn btn--primary"><Download size={16} aria-hidden="true" /> Download <OsText /></a>
+                  <DownloadLink className="btn btn--primary"><Download size={16} aria-hidden="true" /> Download for Windows</DownloadLink>
+                  <a href={LOGIN_LINK} target="_blank" rel="noopener noreferrer" className="navbar__login" aria-label="Login (opens in a new tab)"><User size={18} aria-hidden="true" /> Login ↗</a>
                   <Link to="/contact-us" className="btn btn--outline">Book a Demo</Link>
                   <GoogleRating />
                 </div>
@@ -185,15 +187,17 @@ export default function Header() {
                   <CloudMark />
                   Online Billing Software
                 </span>
-                <a href={LOGIN_LINK} className="navbar__login">
+                <a href={LOGIN_LINK} target="_blank" rel="noopener noreferrer" className="navbar__login" aria-label="Login (opens in a new tab)">
                   <User size={21} strokeWidth={2} aria-hidden="true" />
-                  <span>Login</span>
+                  <span>Login ↗</span>
                 </a>
               </div>
 
               {/* Mobile only: opens the matching app store beside the menu toggle */}
               <a
-                href={mobileApp.link}
+                href={mobileApp.store === 'other' ? ANDROID_APP_LINK : mobileApp.link}
+                target="_blank"
+                rel="noopener noreferrer"
                 className={`navbar__demo${mobileApp.store === 'android' ? ' navbar__demo--android' : mobileApp.store === 'ios' ? ' navbar__demo--ios' : ''}`}
                 aria-label="Install Angadi app"
               >

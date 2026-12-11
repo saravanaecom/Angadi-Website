@@ -1,3 +1,4 @@
+import DownloadLink from '../components/DownloadLink'
 import HeroPlatforms from '../components/home/HeroPlatforms'
 import { useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -7,7 +8,7 @@ import { PRICING_OPTIONS, FREE_FEATURES, COMPARISON_FEATURES, getComparison } fr
 import '../styles/pricing.css'
 
 const TAB_ICONS = [Gift, Monitor, Cloud, Smartphone, Layers, Warehouse]
-const FREE_ICONS = [Building2, Package, ShoppingCart, Receipt, Wallet, MessageCircle, ShoppingCart, ChartLine]
+const FREE_ICONS = [Building2, Package, ShoppingCart, Wallet, ShoppingCart, ChartLine, Monitor, MessageCircle]
 
 function Included({ value }) {
   if (typeof value !== 'boolean') return <span>{value}</span>
@@ -136,6 +137,7 @@ export default function Pricing() {
     <Seo title="Pricing Plans — Free, Offline, Online & Mobile" description="Compare Angadi Free Edition, Offline Software, Online 360, Mobile App and Hybrid packages. Explore Angadi Ultimate for multi-branch and warehouse software." path="/pricing" />
     <div className="pricing-page"><div className="container">
       <header className="pricing-heading"><p>ANGADI PRICING</p><h1>Choose Your Angadi Plan</h1><span>Flexible billing options for every business.</span></header>
+      <aside className="pricing-beta" aria-label="Beta version launch"><div><span className="pricing-beta__badge">BETA VERSION LAUNCH</span><h2>Meet the new Angadi Beta.</h2><p>Try the beta release and share your feedback with us.</p></div><DownloadLink className="package-button">Download for Windows <ArrowRight size={18} aria-hidden="true" /></DownloadLink></aside>
       <div className="package-tabs" role="tablist" aria-label="Billing software editions">{PRICING_OPTIONS.map((item, i) => {
         const Icon = TAB_ICONS[i]
         return <button key={item.id} ref={el => { tabs.current[i] = el }} id={`package-tab-${item.id}`} role="tab" type="button" aria-selected={active === item.id} aria-controls="package-panel" tabIndex={active === item.id ? 0 : -1} onClick={() => setActive(item.id)} onKeyDown={event => navigateTabs(event, i)}>

@@ -652,6 +652,14 @@ img, svg { display: block; max-width: 100%; }
 .footer__links { display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
 .footer__links a { display: inline-flex; align-items: center; gap: 8px; }
 .footer__links a:hover { color: #fff; }
+.footer__grid--home > * { min-width: 0; }
+.footer__grid--home a { overflow-wrap: anywhere; }
+.footer__grid--home .footer__links svg { flex-shrink: 0; }
+.footer__product-group .footer__title { text-align: left; }
+@media (min-width: 768px) { .footer__grid--home { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1200px) {
+  .footer__grid--home { max-width: 1480px; padding-inline: 32px; grid-template-columns: 1.25fr .65fr 1fr 1.1fr 1.1fr; gap: 24px; }
+}
 .footer__bar { margin-top: 40px; padding: 16px 0 88px; background: #071f13; border-top: 1px solid rgba(163, 230, 53, .15); font-size: 13.5px; color: #9fb8a8; }
 .footer__bar-in { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
 .footer__bar nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; }
@@ -893,3 +901,10 @@ a.mega__item:hover .mega__ic { background: linear-gradient(135deg, #063b20, var(
   .hdr__trust b { font-size: 15px; }
   .hdr__trust-icon { width: 28px; height: 28px; font-size: 15px; }
 }
+
+/* Keep customer login prominent, including keyboard focus. */
+.navbar__login { border: 2px solid #b6e776; box-shadow: 0 0 0 3px #edf8e6, 0 7px 16px rgba(6,59,32,.24); }
+.navbar__login:focus-visible { outline: 3px solid #0f7a3d; outline-offset: 4px; }
+.download-error { display: block; color: #a61b1b; background: #fff; padding: 6px 10px; font-size: 13px; line-height: 1.4; }
+a[aria-busy="true"] { cursor: progress; opacity: .75; }
+.platforms__link { display: inline-flex; align-items: center; gap: 5px; text-decoration: underline; text-underline-offset: 3px; }

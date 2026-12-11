@@ -20,6 +20,7 @@ export const routes = [
       { path: 'products', lazy: () => import('./pages/Products').then(page()) },
       ...PRODUCTS.map((p) => ({ path: `products/${p.slug}`, lazy: () => import('./pages/ProductPage').then(page({ product: p })) })),
       ...FREE_BILLING_PAGES.map((product) => ({ path: product.slug, lazy: () => import('./pages/FreeBillingPage.jsx').then(page({ product })) })),
+      { path: 'thank-you', lazy: () => import('./pages/ThankYou').then(page()) },
       { path: 'pricing', lazy: () => import('./pages/Pricing').then(page()) },
       { path: 'features', lazy: () => import('./pages/Features').then(page()) },
       { path: 'blog', lazy: () => import('./pages/Blog').then(page()) },

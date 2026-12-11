@@ -1,4 +1,7 @@
 import { Link } from 'react-router-dom'
+import { useState } from 'react'
+import DownloadLink from '../components/DownloadLink'
+import DemoRequestDialog from '../components/DemoRequestDialog'
 import { ArrowRight, Check, Plus } from 'lucide-react'
 import Seo from '../components/Seo'
 import PricingCards from '../components/PricingCards'
@@ -20,6 +23,7 @@ function ContentBlocks({ blocks }) {
 }
 
 export default function FreeBillingPage({ product: p }) {
+  const [demoOpen, setDemoOpen] = useState(false)
   const jsonLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }
   return <>
     <Seo title={p.title} description={p.description} path={`/${p.slug}`} jsonLd={jsonLd} />
@@ -31,7 +35,10 @@ export default function FreeBillingPage({ product: p }) {
             <span className="pp-pill">Online · Offline · Mobile</span>
             <h1>{p.heading}</h1>
             {p.intro.map((text) => <p key={text} className="free-page__intro">{text}</p>)}
-            <div className="pp-btns"><Link to="/contact-us" className="pp-btn pp-btn--lime">{p.slug === 'free-mobile-billing-software' ? 'Explore Mobile Billing' : 'Get Started Free'} <ArrowRight size={18} aria-hidden="true" /></Link><a href="#plans" className="pp-btn pp-btn--wa">Explore Plans</a></div>
+            <div className="pp-btns">
+              <DownloadLink className="pp-btn pp-btn--lime">Start Free – Lifetime Free <ArrowRight size={18} aria-hidden="true" /></DownloadLink>
+              <button type="button" className="pp-btn pp-btn--wa" onClick={() => setDemoOpen(true)}>Book Free Demo</button>
+            </div>
             <p className="free-page__note">Lifetime-free offline Starter available. Online and mobile packages are priced separately.</p>
           </div>
           <img src={p.heroImage} width={p.heroWidth} height={p.heroHeight} alt={`Angadi ${p.short} promotional banner`} fetchPriority="high" />
@@ -52,7 +59,8 @@ export default function FreeBillingPage({ product: p }) {
     <section className="section section--tint"><div className="container">
       <h2 className="section__title">Explore More Billing Solutions</h2>
       <div className="free-page__related">{FREE_BILLING_PAGES.filter(other => other.slug !== p.slug).map(other => <Link key={other.slug} to={`/${other.slug}`}>{other.short}<ArrowRight size={18} aria-hidden="true" /></Link>)}</div>
-      <div className="pp-btns"><Link to="/contact-us" className="pp-btn pp-btn--lime">Book a Free Demo <ArrowRight size={18} aria-hidden="true" /></Link><Link to="/pricing" className="pp-btn pp-btn--wa">View Plans &amp; Pricing</Link></div>
+      <div className="pp-btns"><button type="button" className="pp-btn pp-btn--lime" onClick={() => setDemoOpen(true)}>Book Free Demo <ArrowRight size={18} aria-hidden="true" /></button><Link to="/pricing" className="pp-btn pp-btn--wa">View Plans &amp; Pricing</Link></div>
     </div></section>
+    {demoOpen && <DemoRequestDialog onClose={() => setDemoOpen(false)} />}
   </>
 }

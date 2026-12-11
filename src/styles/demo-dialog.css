@@ -1,0 +1,6 @@
+.demo-dialog { width: min(720px, calc(100% - 32px)); max-height: calc(100dvh - 32px); margin: auto; padding: 28px; border: 1px solid var(--line); border-radius: 20px; background: white; color: var(--ink); overflow-y: auto; box-shadow: var(--shadow); }
+.demo-dialog::backdrop { background: rgb(7 31 19 / 60%); }
+.demo-dialog__header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+.demo-dialog__header h2 { font-size: 24px; color: var(--green-dark); }
+.demo-dialog__header button { display: grid; place-items: center; flex-shrink: 0; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 8px; background: var(--green-light); color: var(--green-dark); cursor: pointer; }
+@media (max-width: 540px) { .demo-dialog { padding: 20px; } }

@@ -35,11 +35,11 @@ export const FREE_FEATURES = [
   ['Company & Users', 'Single Company & Single User'],
   ['Core Masters', 'Item, Party & Account'],
   ['Sales & Returns', 'B2B Screen'],
-  ['Bills', '50 Bills / Day'],
   ['Payment / Receipt', 'Not Billwise'],
-  ['WhatsApp Integration', '10 Bill Sends / Day'],
   ['Purchase & Returns', 'Included'],
   ['Basic Reports', 'Included'],
+  ['Easy-to-Use Interface', 'Simple & Smooth Billing Experience'],
+  ['Self-Service Support Only', 'Video Tutorials + AI Chat Assistance Available'],
 ]
 
 export function getComparison(id) {

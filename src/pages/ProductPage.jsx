@@ -1,4 +1,8 @@
+import HERO_CONTENT from '../data/products/heroContent.json'
 import { Link } from 'react-router-dom'
+import { useState } from 'react'
+import DownloadLink from '../components/DownloadLink'
+import DemoRequestDialog from '../components/DemoRequestDialog'
 import { ArrowRight, Plus, ListChecks, Award, Store, Headphones } from 'lucide-react'
 import Seo from '../components/Seo'
 import StatStrip from '../components/StatStrip'
@@ -7,26 +11,16 @@ import { heroSrc, heroSrcSet } from '../data/heroSlides'
 import PAGE_IMAGES from '../data/products/pageImages.json'
 import { HARDWARE } from '../data/supermarketPage'
 import { productPath } from '../data/products/catalog'
-import { PHONE, PHONE_DISPLAY, PHONE_LINK, SITE_URL, WHATSAPP_LINK } from '../data/site'
+import { PHONE, PHONE_DISPLAY, PHONE_LINK, SITE_URL } from '../data/site'
 import '../styles/product-page.css'
 
 const DEVICE_SIZES = '(min-width: 1024px) 560px, calc(100vw - 48px)'
 
-function WhatsAppIcon() {
-  return (
-    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-      <path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1.1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.4Z" />
-    </svg>
-  )
-}
-
-function CtaButtons() {
-  return (
-    <div className="pp-btns">
-      <Link to="/contact-us" className="pp-btn pp-btn--lime">Book Free Demo <ArrowRight size={18} aria-hidden="true" /></Link>
-      <a href={WHATSAPP_LINK} className="pp-btn pp-btn--wa" target="_blank" rel="noopener noreferrer"><WhatsAppIcon /> WhatsApp Us</a>
-    </div>
-  )
+function CtaButtons({ onDemo }) {
+  return <div className="pp-btns">
+    <DownloadLink className="pp-btn pp-btn--lime">Free Trial <ArrowRight size={18} aria-hidden="true" /></DownloadLink>
+    <button type="button" className="pp-btn pp-btn--wa" onClick={onDemo}>Book Free Demo</button>
+  </div>
 }
 
 // Decorative phone with a mini sales chart (numbers are illustrative)
@@ -69,7 +63,7 @@ function buildJsonLd(p, path, description, count) {
         operatingSystem: p.operatingSystem || 'Windows, macOS, Web, Android, iOS',
         url: SITE_URL + path,
         description,
-        areaServed: [{ '@type': 'City', name: 'Chennai' }, { '@type': 'State', name: 'Tamil Nadu' }],
+        areaServed: p.areaServed || 'India',
         featureList: p.groups.flatMap((g) => g.items.map(([, t]) => t)),
         ...(p.offer === null ? {} : { offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR', description: '14-day free trial' } }),
         publisher: { '@type': 'Organization', name: 'Angadi', url: SITE_URL, telephone: `+91${PHONE}` },
@@ -91,7 +85,9 @@ function buildJsonLd(p, path, description, count) {
 }
 
 // One template for every shop-type page under /products/<slug> (layout: hero, 3 feature groups, hardware, FAQ, CTA)
-export default function ProductPage({ product: p }) {
+export default function ProductPage({ product }) {
+  const p = { ...product, ...HERO_CONTENT[product.slug] }
+  const [demoOpen, setDemoOpen] = useState(false)
   const pageImages = PAGE_IMAGES[p.slug]
   const path = productPath(p.slug)
   const count = p.groups.reduce((n, g) => n + g.items.length, 0)
@@ -105,7 +101,7 @@ export default function ProductPage({ product: p }) {
     <>
       <Seo title={p.title} description={p.description} path={path} jsonLd={buildJsonLd(p, path, p.description, count)} />
 
-      <section className="pp-hero">
+      <section className="pp-hero pp-hero--compact">
         <div className="container pp-hero__in">
           <div>
             <nav aria-label="Breadcrumb">
@@ -118,19 +114,21 @@ export default function ProductPage({ product: p }) {
             <p className="pp-pill">{p.pill}</p>
             <h1>{p.h1} <em>{p.h1em}</em></h1>
             <p className="pp-hero__text">{p.heroText}</p>
-            <CtaButtons />
+            {p.heroSecondaryText && <p className="pp-hero__text">{p.heroSecondaryText}</p>}
+            <CtaButtons onDemo={() => setDemoOpen(true)} />
             {p.showStats !== false && <StatStrip stats={stats} />}
           </div>
           <div className="pp-dev pp-dev--hero">
             <div className="pp-lap"><DeviceImage image={p.hero.image} src={pageImages?.hero} alt={p.hero.alt} eager /></div>
             <i className="pp-lap__base" aria-hidden="true" />
-            {p.showPhone !== false && <PhoneMock label="Live Sales" amount="₹1,24,800" foot="3 branches · synced" bars={[30, 55, 45, 70, 60, 85, 100]} />}
           </div>
         </div>
       </section>
 
+      {demoOpen && <DemoRequestDialog onClose={() => setDemoOpen(false)} />}
+
       {p.groups.map((g, k) => (
-        <section key={g.id} id={g.id} className={`pp-sec${k % 2 ? ' pp-sec--alt' : ''}`} aria-labelledby={`${g.id}-title`}>
+        <section key={g.id} id={g.id} className={`pp-sec${k % 2 ? ' pp-sec--alt' : ''} pp-sec--compact`} aria-labelledby={`${g.id}-title`}>
           <div className={`container pp-sec__in${k % 2 ? ' pp-sec__in--rev' : ''}`}>
             <div className={`pp-dev${k === 1 ? ' pp-dev--mon' : ''}`}>
               {k === 1 ? (
@@ -164,7 +162,7 @@ export default function ProductPage({ product: p }) {
         </section>
       ))}
 
-      {p.showHardware !== false && <section className="pp-hw" aria-labelledby="hw-title">
+      {p.showHardware !== false && <section className="pp-hw pp-hw--compact" aria-labelledby="hw-title">
         <div className="container">
           <div className="pp-head">
             <p className="pp-eyebrow">Hardware Ready</p>
@@ -205,7 +203,7 @@ export default function ProductPage({ product: p }) {
               <h2 id="cta-title">{p.cta}</h2>
               <p>{p.ctaText || 'Free installation, free training and 14 days free trial. No credit card needed.'}</p>
             </div>
-            <CtaButtons />
+            <CtaButtons onDemo={() => setDemoOpen(true)} />
           </div>
         </div>
       </section>

@@ -1,0 +1,82 @@
+{
+  "grocery-billing-software": {
+    "h1em": "for Quick Billing & Everyday Stock Control",
+    "heroSecondaryText": "Track loose-item sales, customer credit and daily purchases in one place. Review stock levels and supplier balances to plan replenishment before essentials run out."
+  },
+  "retail-shop-billing-software": {
+    "h1em": "for Faster Billing & Organised Shop Accounts",
+    "heroSecondaryText": "Create clear invoices, record purchases and returns, and follow customer balances. Review item-wise sales and available stock to keep everyday shop operations organised."
+  },
+  "vegetable-fruit-billing-software": {
+    "h1em": "for Fresh Stock & Accurate Weighing",
+    "heroSecondaryText": "Keep daily price changes, supplier purchases and wastage records together. Review quantities sold and remaining stock to plan fresh purchases and reduce avoidable spoilage."
+  },
+  "garments-textile-billing-software": {
+    "h1em": "for Size, Colour & Style-wise Stock",
+    "heroSecondaryText": "Manage barcode tags, seasonal offers and customer exchanges alongside daily sales. Review size and colour availability to replenish popular collections and organise your stockroom."
+  },
+  "footwear-billing-software": {
+    "h1em": "for Size-wise Stock & Easy Exchanges",
+    "heroSecondaryText": "Track articles, brands and sizes across purchases and sales. Keep exchanges and customer records organised, and review product performance before ordering your next range."
+  },
+  "mobile-computer-shop-billing-software": {
+    "h1em": "for Serial Tracking & Service Records",
+    "heroSecondaryText": "Link purchases and sales to product serial numbers, maintain warranty details and follow service jobs. Keep accessories, customer records and repair updates organised alongside device billing."
+  },
+  "spa-salon-billing-software": {
+    "h1em": "for Appointments & Service Billing",
+    "heroSecondaryText": "Keep service bills, product sales and customer visits together. Review staff commissions, membership packages and appointment records to plan your day and manage repeat business."
+  },
+  "wholesale-billing-software": {
+    "h1em": "for Bulk Orders & Customer Accounts",
+    "heroSecondaryText": "Review supplier purchases, sales returns and available stock before fulfilling bulk orders. Track party-wise outstanding amounts and use sales reports to plan replenishment and payment follow-up."
+  },
+  "fmcg-distributor-billing-software": {
+    "h1em": "for Retailer Orders & Route Stock",
+    "heroSecondaryText": "Keep retailer dues, delivery quantities and return records easy to review. Plan stock for each sales round and compare orders with available inventory before dispatch."
+  },
+  "pharma-distributor-billing-software": {
+    "h1em": "for Batch Tracking & Expiry Review",
+    "heroSecondaryText": "Review batch references and expiry dates alongside incoming and outgoing quantities. Maintain party balances, supplier records and returns so your team can trace transactions during stock reviews."
+  },
+  "warehouse-inventory-software": {
+    "h1em": "for Clear Stock Movement & Dispatch",
+    "heroSecondaryText": "Follow products from goods receipt through storage and outward movement. Compare physical counts with recorded stock and review supplier references before preparing replenishment or dispatch."
+  },
+  "gst-billing-software": {
+    "h1em": "for Organised Invoices & Tax Records",
+    "heroSecondaryText": "Maintain customer tax details and item codes alongside sales and return records. Review invoice totals and report data before sharing them with your accountant for reconciliation."
+  },
+  "e-invoice-e-way-bill-software": {
+    "h1em": "for Invoice & Transport Document Tracking",
+    "heroSecondaryText": "Keep customer GST details, invoice references and dispatch information together. Review required data and document status before proceeding with your applicable e-invoice or e-way bill workflow."
+  },
+  "quotation-invoice-software": {
+    "h1em": "for Quotes, Orders & Clear Invoices",
+    "heroSecondaryText": "Keep customer quotations and invoice references linked for follow-up. Check accepted quantities, prices and tax details before billing, and give your team a clear record for order handover."
+  },
+  "cloud-billing-software": {
+    "h1em": "for Connected Billing & Business Visibility",
+    "heroSecondaryText": "Keep sales, inventory and customer records available through your supported cloud setup. Review business activity away from the counter and discuss device access and backup options during your demo."
+  },
+  "web-billing-software": {
+    "h1em": "for Browser Access & Everyday Invoicing",
+    "heroSecondaryText": "Manage invoice details, customer records and stock reviews from your supported web workspace. Keep your team working with consistent records and check access requirements before choosing a plan."
+  },
+  "multi-branch-billing-software": {
+    "h1em": "for Head Office & Branch Coordination",
+    "heroSecondaryText": "Review branch-wise sales, stock transfers and central product information. Keep head office and store teams informed with clear records of stock received, dispatched and sold at each location."
+  },
+  "android-billing-app": {
+    "h1em": "for Billing on Your Android Device",
+    "heroSecondaryText": "Keep product details, customer records and daily sales close at hand. Explore supported invoice sharing and stock features, and choose the mobile plan that suits your counter or field work."
+  },
+  "owner-mobile-app": {
+    "h1em": "for Sales & Stock Visibility on the Move",
+    "heroSecondaryText": "Review business summaries and stock information without staying at the billing counter. Use your connected owner access to follow store activity and discuss device and account permissions during a demo."
+  },
+  "van-sales-billing-app": {
+    "h1em": "for Route Sales & Field Collections",
+    "heroSecondaryText": "Keep retailer orders, vehicle stock and payment records organised during visits. Review returns and daily sales when your route is complete, and confirm connectivity and device requirements for your team."
+  }
+}

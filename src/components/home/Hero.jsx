@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
-import { Link } from 'react-router-dom'
 import { ArrowRight, Check } from 'lucide-react'
+import DownloadLink from '../DownloadLink'
+import DemoRequestDialog from '../DemoRequestDialog'
 import HeroHighlights from './HeroHighlights'
 import '../../styles/home-content.css'
 import { HERO_SLIDES, HERO_SIZES, heroSrc, heroSrcSet } from '../../data/heroSlides'
@@ -14,6 +15,7 @@ function highlightText(text, highlight) {
 }
 
 export default function Hero() {
+  const [demoOpen, setDemoOpen] = useState(false)
   const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
   // No fade on first paint, so the heading shows at once (better LCP)
@@ -32,10 +34,10 @@ export default function Hero() {
 
   // Auto-play; stops on hover/focus and for people who prefer reduced motion
   useEffect(() => {
-    if (paused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    if (demoOpen || paused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     const t = setTimeout(() => { setMoved(true); setIndex((i) => (i + 1) % count) }, AUTOPLAY_MS)
     return () => clearTimeout(t)
-  }, [index, paused, count])
+  }, [index, paused, count, demoOpen])
 
   const onTouchStart = (e) => { touchX.current = e.touches[0].clientX }
   const onTouchEnd = (e) => {
@@ -71,17 +73,16 @@ export default function Hero() {
               >
                 <p className="pill">{sl.pill}</p>
                 <Title className="hero__title">
-                  {sl.compact ? <>{sl.title[0]} <span>{sl.title[1]}</span></> : <>{sl.title[0]}<br />
-                  {sl.title[1]}<br />
+                  {sl.compact ? <>{sl.title[0]} <span>{sl.title[1]}</span></> : <>{sl.title[0]} {sl.title[1]}<br />
                   <span>{sl.title[2]}</span></>}
                 </Title>
                 <p className="hero__text">{highlightText(sl.text, sl.textHighlight)}</p>
                 {sl.secondaryText && <p className="hero__text">{highlightText(sl.secondaryText, sl.secondaryHighlight)}</p>}
                 <div className="btn-row">
-                  <Link to="/contact-us" className="btn btn--primary btn--lg">
-                    {sl.cta || 'Free Trial (14 Days)'} <ArrowRight size={18} />
-                  </Link>
-                  {!sl.compact && <Link to="/contact-us" className="btn btn--outline btn--lg">Book a Live Demo</Link>}
+                  <DownloadLink className="btn btn--primary btn--lg">
+                    {sl.cta} <ArrowRight size={18} />
+                  </DownloadLink>
+                  {!sl.compact && <button type="button" className="btn btn--outline btn--lg" onClick={() => setDemoOpen(true)}>Book a Live Demo</button>}
                 </div>
                 {!sl.compact && <ul className="hero__points">
                   {sl.points.map((p) => (
@@ -129,6 +130,7 @@ export default function Hero() {
       </div>
 
       <HeroHighlights />
+      {demoOpen && <DemoRequestDialog onClose={() => setDemoOpen(false)} />}
     </section>
   )
 }

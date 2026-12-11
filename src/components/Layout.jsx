@@ -4,9 +4,17 @@ import Header from './Header'
 import Footer from './Footer'
 import FloatingContact from './FloatingContact'
 import LaunchCountdown, { HomeCelebration, HomeLaunchOffers } from './LaunchCountdown'
+import { PRODUCTS, productPath } from '../data/products/catalog'
+import FREE_BILLING_PAGES from '../data/freeBillingPages.json'
 
-// Set to true when the launch preview should be shown again.
-const LAUNCH_PREVIEW_ENABLED = false
+const OFFER_PAGES = new Set([
+  ...PRODUCTS.map(product => productPath(product.slug)),
+  ...FREE_BILLING_PAGES.map(page => `/${page.slug}`),
+  '/pricing',
+])
+
+// Gate every route until the fixed launch countdown and opening animation finish.
+const LAUNCH_PREVIEW_ENABLED = true
 
 // On every page change: jump to the #section if the link has one, otherwise to the top
 function ScrollOnNavigate() {
@@ -21,13 +29,12 @@ function ScrollOnNavigate() {
 
 export default function Layout() {
   const { pathname } = useLocation()
-  const [launchActive, setLaunchActive] = useState(false)
+  const currentPath = pathname.replace(/\/+$/, '') || '/'
+  const [launchActive, setLaunchActive] = useState(LAUNCH_PREVIEW_ENABLED)
   const [launchVisible, setLaunchVisible] = useState(false)
-  const initialPath = useRef(pathname)
   const launchCompleted = useRef(false)
   useEffect(() => {
-    if (LAUNCH_PREVIEW_ENABLED && initialPath.current === '/') {
-      setLaunchActive(true)
+    if (LAUNCH_PREVIEW_ENABLED) {
       setLaunchVisible(true)
     }
   }, [])
@@ -48,8 +55,10 @@ export default function Layout() {
   return (
     <>
       {launchVisible && <LaunchCountdown onReveal={finishLaunch} />}
-      {launchCompleted.current && !launchActive && pathname === '/' && <><HomeLaunchOffers /><HomeCelebration /></>}
-      <div inert={launchActive} aria-hidden={launchActive || undefined}>
+      {launchActive && !launchVisible && <div role="status">Preparing the Angadi launch countdown…</div>}
+      {!launchActive && (OFFER_PAGES.has(currentPath) || (launchCompleted.current && currentPath === '/')) &&
+        <div key={currentPath}><HomeLaunchOffers /><HomeCelebration /></div>}
+      {!launchActive && <div>
       <ScrollOnNavigate />
       <a href="#main" className="skip-link">Skip to content</a>
       <Header />
@@ -58,7 +67,7 @@ export default function Layout() {
       </main>
       <Footer />
       <FloatingContact />
-      </div>
+      </div>}
     </>
   )
 }

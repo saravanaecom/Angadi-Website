@@ -1,0 +1,8 @@
+.thank-you { max-width: 620px; margin: 40px auto; padding: 28px 24px; text-align: center; border: 1px solid #dce9df; border-radius: 20px; background: #f7fcf8; }
+.thank-you__icon { color: #0f7a3d; margin-bottom: 12px; }
+.thank-you h1 { font-size: clamp(24px, 4vw, 32px); line-height: 1.2; margin-bottom: 12px; }
+.thank-you p { color: #4b6052; line-height: 1.6; }
+.thank-you__actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin: 22px 0 16px; }
+.thank-you__links { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; font-size: 14px; }
+.thank-you__links a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 660px) { .thank-you { margin: 24px 16px; padding: 24px 18px; } }

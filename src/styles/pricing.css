@@ -191,3 +191,10 @@
   .mobile-plan__feature dt { min-width: 0; }
   .mobile-plan__features { grid-template-columns: minmax(0, 1fr); }
 }
+
+.pricing-beta { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 22px 26px; margin: 0 0 28px; border: 1px solid #b6dca6; border-radius: 18px; background: linear-gradient(110deg, #f1fae9, #e5f6ee); }
+.pricing-beta__badge { display: inline-block; padding: 5px 10px; margin-bottom: 8px; border-radius: 20px; background: #d5f18c; color: #21411b; font-size: 11px; font-weight: 800; letter-spacing: 1px; }
+.pricing-beta h2 { font-size: clamp(21px, 3vw, 28px); margin: 0 0 6px; color: #124c2b; }
+.pricing-beta p { margin: 0; color: #4b6052; font-size: 14px; }
+.pricing-beta .package-button { flex-shrink: 0; width: auto; }
+@media (max-width: 640px) { .pricing-beta { align-items: flex-start; flex-direction: column; padding: 20px; gap: 16px; } }

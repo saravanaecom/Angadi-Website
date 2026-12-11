@@ -1,3 +1,5 @@
+import { ANDROID_APP_LINK, LOGIN_LINK } from '../../data/site'
+import DownloadLink from '../DownloadLink'
 import { Monitor, Smartphone, Globe } from 'lucide-react'
 
 // Brand marks drawn inline (tiny, no extra request)
@@ -26,7 +28,7 @@ export default function HeroPlatforms() {
           <p className="platforms__title"><Icon size={14} strokeWidth={2.4} aria-hidden="true" /> {title}</p>
           <ul className="platforms__list" aria-label={`${title} platforms`}>
             {items.map(([Mark, name]) => (
-              <li key={name}><Mark />{name}</li>
+              <li key={name}>{name === 'Windows' ? <DownloadLink className="platforms__link"><Mark />{name}</DownloadLink> : name === 'Android' || name === 'Web' ? <a className="platforms__link" href={name === 'Android' ? ANDROID_APP_LINK : LOGIN_LINK} target="_blank" rel="noopener noreferrer" aria-label={`${name} (opens in a new tab)`}><Mark />{name}</a> : <><Mark />{name}</>}</li>
             ))}
           </ul>
         </div>

@@ -130,5 +130,25 @@
   .pp-hero .pp-btns .pp-btn { font-size: 13.5px; padding: 12px 6px; white-space: normal; text-align: center; }
 }
 @media (prefers-reduced-motion: reduce) { .pp-btn, .pp-faq__item summary i { transition: none; } }
+
+/* Product detail pages: compact spacing and Home slide 1 typography. */
+.pp-hero--compact { padding-bottom: 28px; }
+.pp-sec--compact { padding-block: 32px; }
+.pp-hw--compact { padding-top: 32px; }
+@media (max-width: 1023px) {
+  .pp-hero--compact { padding-bottom: 24px; }
+  .pp-sec--compact { padding-block: 24px; }
+  .pp-hw--compact { padding-top: 24px; }
+}
+.pp-hero--compact h1 { font-size: clamp(20.1825px, 1.86875vw, 26.91px); line-height: 1.14; letter-spacing: -.455px; margin: 10px 0; color: var(--ink); }
+.pp-hero--compact h1 em { font-size: 1em; color: var(--green); margin-top: 0; }
+.pp-hero--compact .pp-hero__text { font-size: 16px; line-height: 1.55; margin-bottom: 10px; }
+.pp-hero--compact .pp-pill { font-size: 12px; padding: 6px 14px; margin-bottom: 10px; border-color: #a3d69a; background: #e5f5d8; color: #07562b; }
+.pp-hero.pp-hero--compact .pp-stats { margin-top: 20px; border-radius: 12px; }
+.pp-hero--compact .pp-stats div { padding: 10px 6px; }
+.pp-hero--compact .pp-stats__ic { width: 28px; height: 28px; margin-bottom: 3px; }
+.pp-hero--compact .pp-stats__ic svg { width: 15px; height: 15px; }
+.pp-hero--compact .pp-stats dd { font-size: 21px; }
+.pp-hero--compact .pp-stats dt { font-size: 12px; }
 /* Decorative outline number drawn as generated content, so it isn't read as low-contrast text */
 .pp-num::before { content: attr(data-n); }

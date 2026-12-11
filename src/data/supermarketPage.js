@@ -87,7 +87,7 @@ export const HARDWARE = [
 ]
 
 export const FAQS = [
-  ['Which is the best supermarket billing software in Chennai?', 'Angadi is built for Chennai and Tamil Nadu supermarkets: fast barcode billing, Tamil bills, weighing scale support, GST reports and 24x7 Tamil support. Book a free demo and try it in your own store.'],
+  ['How does Angadi help with supermarket billing?', 'Angadi helps supermarkets manage everyday operations with fast barcode billing, Tamil bills, weighing scale support, GST reports and 24x7 Tamil support. Book a free demo and try it in your own store.'],
   ['Does Angadi work without internet?', 'Yes. Billing runs fully offline on the counter computer and syncs to the cloud when the internet is back, so your queue never stops.'],
   ['Can I print bills in Tamil?', 'Yes. Angadi prints bills in Tamil or English, and you can choose the language for each customer.'],
   ['Which hardware works with Angadi?', 'Common barcode scanners, thermal and A4 printers, weighing scales, cash drawers, customer displays and label printers.'],

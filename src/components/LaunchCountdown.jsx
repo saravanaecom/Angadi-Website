@@ -2,8 +2,9 @@ import { useEffect, useRef, useState } from 'react'
 import { Bell } from 'lucide-react'
 import '../styles/launch.css'
 
-// Trial mode: a fresh 3-second countdown on every full page load.
-export const LAUNCH_TRIAL_SECONDS = 3
+// Fixed launch instant: 12 December 2026, 8:00 AM India Standard Time.
+export const LAUNCH_AT = Date.parse('2026-12-12T08:00:00+05:30')
+const secondsUntilLaunch = () => Math.max(0, Math.ceil((LAUNCH_AT - Date.now()) / 1000))
 
 function HangingOffer({ premium = false }) {
   return (
@@ -13,7 +14,7 @@ function HangingOffer({ premium = false }) {
       <div className="launch-bell" aria-hidden="true"><span>୨୧</span><Bell fill="currentColor" /></div>
       <div className="launch-sign">
         <p>— Launch Offer —</p>
-        {premium ? <h2>Premium <br />Package<strong>50% OFF</strong></h2> : <h2>Offline <br />Free <br />Billing <br />Software</h2>}
+        {premium ? <h2>Premium <br />Package<strong>50% OFF</strong></h2> : <h2>Offline <br />Lifetime <br />Free Billing <br />Software</h2>}
       </div>
     </aside>
   )
@@ -39,7 +40,7 @@ export function HomeCelebration() {
 
 export default function LaunchCountdown({ onReveal }) {
   const screen = useRef(null)
-  const [remaining, setRemaining] = useState(LAUNCH_TRIAL_SECONDS)
+  const [remaining, setRemaining] = useState(secondsUntilLaunch)
   const [phase, setPhase] = useState('countdown')
 
   useEffect(() => {
@@ -50,6 +51,7 @@ export default function LaunchCountdown({ onReveal }) {
       if (!stage.offsetHeight) return
       root.style.setProperty('--ribbon-y', `${ribbon.offsetTop}px`)
       root.style.setProperty('--door-height', `${stage.offsetHeight}px`)
+      root.style.setProperty('--mobile-offer-top', `${root.querySelector('.launch-heading').getBoundingClientRect().bottom - root.getBoundingClientRect().top + 8}px`)
     }
     measure()
     const observer = new ResizeObserver(measure)
@@ -59,9 +61,8 @@ export default function LaunchCountdown({ onReveal }) {
   }, [])
 
   useEffect(() => {
-    const deadline = Date.now() + LAUNCH_TRIAL_SECONDS * 1000
     const update = () => {
-      const seconds = Math.max(0, Math.ceil((deadline - Date.now()) / 1000))
+      const seconds = secondsUntilLaunch()
       setRemaining(seconds)
       if (seconds === 0) {
         setPhase('fountains')
@@ -71,6 +72,7 @@ export default function LaunchCountdown({ onReveal }) {
     }
     const interval = setInterval(update, 200)
     document.addEventListener('visibilitychange', update)
+    update()
     return () => {
       clearInterval(interval)
       document.removeEventListener('visibilitychange', update)
@@ -118,10 +120,15 @@ export default function LaunchCountdown({ onReveal }) {
           {Array.from({ length: 32 }, (_, i) => <i key={i} style={{ '--x': `${(i * 37) % 100}%`, '--delay': `${(i % 7) * .13}s`, '--turn': `${i * 29}deg`, '--fall': `${65 + (i % 4) * 10}vh` }} />)}
         </div>
         <header className="launch-heading">
-          <img src="/images/angadi-logo-180.webp" width="180" height="99" alt="Angadi Billing Software" fetchPriority="high" />
+          <div className="launch-brand-row">
+            <span className="launch-beta">Beta Version</span>
+            <img src="/images/angadi-logo-180.webp" width="180" height="99" alt="Angadi Billing Software" fetchPriority="high" />
+            <span className="launch-beta" aria-hidden="true">Beta Version</span>
+          </div>
           <p className="launch-eyebrow">We are going live</p>
           <h1>{phase === 'countdown' ? 'A new beginning.' : 'Grand Opening!'}</h1>
           <p className="launch-subtitle">Our grand opening starts in</p>
+          <p className="launch-date"><span>Launch Date: 12-12-2026</span><span>Time: 8.00 AM (IST)</span></p>
           <div className="launch-timer" role="timer" aria-label={`${values[0]} hours, ${values[1]} minutes, ${values[2]} seconds remaining`}>
             {values.map((value, i) => <div className="launch-time" key={i}><strong>{String(value).padStart(2, '0')}</strong><span>{['Hours', 'Minutes', 'Seconds'][i]}</span></div>)}
           </div>
@@ -135,7 +142,6 @@ export default function LaunchCountdown({ onReveal }) {
             <circle cx="70" cy="70" r="6" fill="#a97818" stroke="#ffe6a3" />
           </svg>
         </div>
-        <p className="launch-preview">{LAUNCH_TRIAL_SECONDS}-second preview</p>
         <p className="launch-status" role="status">{phase !== 'countdown' ? 'Welcome to Angadi! Opening the website.' : ''}</p>
       </div>
     </section>

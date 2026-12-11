@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import DownloadLink from '../DownloadLink'
 import { ArrowRight, Settings, Headphones, IndianRupee, ShieldCheck } from 'lucide-react'
 
 const PERKS = [
@@ -18,9 +19,9 @@ export default function CtaBanner() {
             Make billing, invoicing and inventory management easier with Angadi. Explore online, offline and mobile billing solutions for your business.
           </p>
           <div className="btn-row">
-            <Link to="/contact-us" className="btn btn--primary btn--lg">
+            <DownloadLink className="btn btn--primary btn--lg">
               Start Free – Lifetime Free <ArrowRight size={18} />
-            </Link>
+            </DownloadLink>
             <Link to="/contact-us" className="btn btn--outline btn--lg">Contact Us</Link>
           </div>
         </div>

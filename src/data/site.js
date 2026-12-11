@@ -12,11 +12,6 @@ export const EMAIL = 'angadiiofficial@gmail.com'
 export const EMAIL_LINK = `mailto:${EMAIL}`
 export const whatsappWith = (text) => `https://wa.me/91${PHONE}?text=${encodeURIComponent(text)}`
 
-// Contact form mail service (Web3Forms, free). Get the key at https://web3forms.com by entering
-// angadiiofficial@gmail.com; mails then arrive in that inbox. Until a key is set the form
-// sends the enquiry on WhatsApp instead.
-export const FORM_ACCESS_KEY = ''
-
 export const NAV_LINKS = [
   { to: '/', label: 'Home' },
   { to: '/about-us', label: 'About Us' },
@@ -29,13 +24,13 @@ export const NAV_LINKS = [
 
 // TODO: replace these placeholders with your real links
 export const SOCIAL_LINKS = {
-  youtube: 'https://www.youtube.com/',
-  facebook: 'https://www.facebook.com/',
-  instagram: 'https://www.instagram.com/',
+  youtube: 'https://www.youtube.com/@AngadiBillingSoftware',
+  facebook: 'https://www.facebook.com/people/Angadi-Billing-Software/61595599531063/?utm_source=chatgpt.com',
+  instagram: 'https://www.instagram.com/angadi_billingsoftware/?utm_source=chatgpt.com',
   linkedin: 'https://www.linkedin.com/',
 }
-export const DOWNLOAD_LINK = '/contact-us' // change to the software download link
-export const ANDROID_APP_LINK = 'https://play.google.com/store/apps/details?id=com.kassapos.billmaster&hl=en_IN'
+export const DOWNLOAD_LINK = '/downloads/Angadi.exe'
+export const ANDROID_APP_LINK = 'https://play.google.com/store/apps/details?id=in.angadi.billingapp&hl=en_IN'
 export const IOS_APP_LINK = 'https://apps.apple.com/in/app/bill-master/id6738004666'
 
 export function getMobileAppStore({ userAgent = '', platform = '', maxTouchPoints = 0 } = {}) {
@@ -55,6 +50,6 @@ export function getMobileAppLink(device = {}) {
   return DOWNLOAD_LINK
 }
 
-export const LOGIN_LINK = '/contact-us' // change to the customer login page
+export const LOGIN_LINK = 'https://app.angadii.in/'
 export const GOOGLE_REVIEW_LINK = 'https://www.google.com/maps' // change to your Google Business review page
 export const GOOGLE_RATING = '4.9' // change to your real Google rating

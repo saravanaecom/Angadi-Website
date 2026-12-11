@@ -43,3 +43,16 @@ The floating form calls `POST /api/send-whatsapp` with `{ "mobile": "9080738372"
 
 - Change `SITE_URL` in `src/data/site.js` and the domain in `public/robots.txt` and `public/sitemap.xml` to your real domain.
 - Replace the sample numbers (10,000+ customers etc.) and reviews in `src/components/home/` with real ones.
+
+### Installer and download analytics
+
+`public/downloads/Angadi.exe` is the supplied Windows installer. Download buttons fetch and validate the file, hand it to the browser to save, then open `/thank-you`. The page does not claim the user has finished saving or installing it. Failed requests remain on the current page with a retry message.
+
+The existing Google Tag Manager container (`GTM-KNLFZ8LB`) receives these dataLayer custom events:
+
+- `angadi_download_click`: download requested (`file_name`, `page_path`).
+- `angadi_download_started`: file handed to the browser (`file_name`, `file_extension`).
+- `angadi_download_error`: download failed (`file_name`).
+- `angadi_thank_you_view`: Thank You page visited (`page_path`, `download_started`).
+
+To receive these in GA4, configure Custom Event triggers for these names in the existing GTM container, connect them to GA4 Event tags using the Angadi Google tag, and publish the container. Map the listed parameters with Data Layer Variables. Verify with GTM Preview and GA4 DebugView. These code changes do not publish or verify that external container configuration. Use `angadi_download_started` for the download conversion, not every direct Thank You page visit.
