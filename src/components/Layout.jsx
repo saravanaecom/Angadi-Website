@@ -13,7 +13,7 @@ const OFFER_PAGES = new Set([
   '/pricing',
 ])
 
-// Gate every route until the fixed launch countdown and opening animation finish.
+// Keep Contact Us available while the other pages show the launch countdown.
 const LAUNCH_PREVIEW_ENABLED = true
 
 // On every page change: jump to the #section if the link has one, otherwise to the top
@@ -30,7 +30,9 @@ function ScrollOnNavigate() {
 export default function Layout() {
   const { pathname } = useLocation()
   const currentPath = pathname.replace(/\/+$/, '') || '/'
-  const [launchActive, setLaunchActive] = useState(LAUNCH_PREVIEW_ENABLED)
+  const skipLaunch = currentPath === '/contact-us'
+  const [launchPending, setLaunchActive] = useState(LAUNCH_PREVIEW_ENABLED)
+  const launchActive = launchPending && !skipLaunch
   const [launchVisible, setLaunchVisible] = useState(false)
   const launchCompleted = useRef(false)
   useEffect(() => {
@@ -54,7 +56,7 @@ export default function Layout() {
   }, [launchActive])
   return (
     <>
-      {launchVisible && <LaunchCountdown onReveal={finishLaunch} />}
+      {launchVisible && !skipLaunch && <LaunchCountdown onReveal={finishLaunch} />}
       {launchActive && !launchVisible && <div role="status">Preparing the Angadi launch countdown…</div>}
       {!launchActive && (OFFER_PAGES.has(currentPath) || (launchCompleted.current && currentPath === '/')) &&
         <div key={currentPath}><HomeLaunchOffers /><HomeCelebration /></div>}

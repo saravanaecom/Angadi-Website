@@ -50,6 +50,6 @@ export function getMobileAppLink(device = {}) {
   return DOWNLOAD_LINK
 }
 
-export const LOGIN_LINK = 'https://app.angadii.in/'
+export const LOGIN_LINK = '/angadi-360-online'
 export const GOOGLE_REVIEW_LINK = 'https://www.google.com/maps' // change to your Google Business review page
 export const GOOGLE_RATING = '4.9' // change to your real Google rating

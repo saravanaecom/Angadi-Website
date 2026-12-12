@@ -9,6 +9,7 @@ import { BLOG_POSTS } from './data/blog'
 const page = (props) => ({ default: Page }) => ({ Component: () => <Page {...props} /> })
 
 export const routes = [
+  { path: '/angadi-360-online', lazy: () => import('./pages/OnlineComingSoon').then(page()) },
   {
     path: '/',
     element: <Layout />,
