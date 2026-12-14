@@ -1,4 +1,5 @@
 import PricingCards from '../components/PricingCards'
+import { HomeLaunchOffers } from '../components/LaunchCountdown'
 import Seo from '../components/Seo'
 import Hero from '../components/home/Hero'
 import BusinessTypes from '../components/home/BusinessTypes'
@@ -42,6 +43,7 @@ export default function Home() {
         path="/"
         jsonLd={jsonLd}
       />
+      <HomeLaunchOffers />
       <Hero />
       <BusinessTypes />
       <WhyTrust />

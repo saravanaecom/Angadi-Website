@@ -1,7 +1,7 @@
 // Package inclusions transcribed from the supplied Angadi comparison images.
 export const PRICING_OPTIONS = [
   { id: 'free', title: 'Angadi Free', subtitle: '₹0 · Starter Package' },
-  { id: 'offline', title: 'Angadi Desktop', subtitle: 'Offline Desktop + Web' },
+  { id: 'offline', title: 'Angadi Desktop', subtitle: 'Offline Desktop' },
   { id: 'online', title: 'Angadi Online 360', subtitle: 'Desktop + Web + Mobile' },
   { id: 'mobile', title: 'Angadi Mobile', subtitle: 'Android & iOS' },
   { id: 'hybrid', title: 'Angadi Hybrid', subtitle: 'Offline + Online' },

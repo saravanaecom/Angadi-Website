@@ -161,6 +161,9 @@
 .launch-seal::after { content: ''; position: absolute; top: 90%; left: 14%; width: 72%; height: 42px; background: linear-gradient(90deg,#d6a32f 4%,#07652d 9% 45%,#efca62 49% 54%,#07652d 59% 91%,#d6a32f 96%); clip-path: polygon(10% 0,90% 0,100% 100%,65% 75%,50% 100%,35% 75%,0 100%); }
 .launch-confetti--inside i:nth-child(7n) { width: 16px; height: 16px; background: #e8b132; clip-path: polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%); }
 .launch-home-offers { position: fixed; inset: 0; pointer-events: none; z-index: 80; font-family: Georgia, 'Times New Roman', serif; }
+#main > .launch-home-offers .launch-offer,
+#main > .launch-home-offers .launch-bell { animation: none; }
+#main > .launch-home-offers .launch-bell { transform: translateX(-50%); }
 .launch-home-offers .launch-offer { top: 145px; width: 128px; padding-top: 76px; }
 .launch-home-offers .launch-offer--left { left: 12px; }
 .launch-home-offers .launch-offer--right { right: 12px; }

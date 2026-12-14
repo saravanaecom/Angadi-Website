@@ -27,9 +27,9 @@ export const SOCIAL_LINKS = {
   youtube: 'https://www.youtube.com/@AngadiBillingSoftware',
   facebook: 'https://www.facebook.com/people/Angadi-Billing-Software/61595599531063/?utm_source=chatgpt.com',
   instagram: 'https://www.instagram.com/angadi_billingsoftware/?utm_source=chatgpt.com',
-  linkedin: 'https://www.linkedin.com/',
+  linkedin: 'https://www.linkedin.com/in/angadi-billing-software-495a64455',
 }
-export const DOWNLOAD_LINK = '/downloads/Angadi.exe'
+export const DOWNLOAD_LINK = 'https://download.angadii.in/Angadi.exe'
 export const ANDROID_APP_LINK = 'https://play.google.com/store/apps/details?id=in.angadi.billingapp&hl=en_IN'
 export const IOS_APP_LINK = 'https://apps.apple.com/in/app/bill-master/id6738004666'
 
