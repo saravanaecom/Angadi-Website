@@ -1,4 +1,4 @@
-import { Link, useLocation } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import FREE_BILLING_PAGES from '../data/freeBillingPages.json'
 import { RETAIL_PRODUCTS } from '../data/products/retail'
 import { Phone, MessageCircle, Mail } from 'lucide-react'
@@ -7,10 +7,9 @@ import { LEGAL_LINKS } from '../data/legal'
 import { NAV_LINKS, PHONE_DISPLAY, PHONE_LINK, WHATSAPP_LINK, EMAIL, EMAIL_LINK } from '../data/site'
 
 export default function Footer() {
-  const { pathname } = useLocation()
   return (
     <footer className="footer">
-      <div className={`container footer__grid${pathname === '/' ? ' footer__grid--home' : ''}`}>
+      <div className="container footer__grid">
         <div>
           <Logo full />
           <p className="footer__about">
@@ -28,7 +27,6 @@ export default function Footer() {
           </ul>
         </nav>
 
-      {pathname === '/' && <>
         <nav className="footer__product-group" aria-label="Free Billing Software">
           <h2 className="footer__title">Free Billing Software</h2>
           <ul className="footer__links">
@@ -41,7 +39,6 @@ export default function Footer() {
             {RETAIL_PRODUCTS.map(product => <li key={product.slug}><Link to={`/products/${product.slug}`}>{product.short} Billing Software</Link></li>)}
           </ul>
         </nav>
-      </>}
 
         <div>
           <h2 className="footer__title">Contact</h2>

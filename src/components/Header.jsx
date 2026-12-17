@@ -6,7 +6,7 @@ import DownloadLink from './DownloadLink'
 import SocialIcons from './SocialIcons'
 import GoogleRating from './GoogleRating'
 import { MegaMenu, MobileProducts } from './ProductsMenu'
-import { NAV_LINKS, PHONE_DISPLAY, PHONE_LINK, DOWNLOAD_LINK, ANDROID_APP_LINK, LOGIN_LINK, getMobileAppLink, getMobileAppStore } from '../data/site'
+import { NAV_LINKS, PHONE_DISPLAY, PHONE_LINK, DOWNLOAD_LINK, ANDROID_APP_LINK, HEADER_LOGIN_LINK, getMobileAppLink, getMobileAppStore } from '../data/site'
 
 const NAV_ICONS = {
   '/': House,
@@ -176,7 +176,7 @@ export default function Header() {
                 </ul>
                 <div className="nav__mobile-extra">
                   <DownloadLink className="btn btn--primary"><Download size={16} aria-hidden="true" /> Download for Windows</DownloadLink>
-                  <a href={LOGIN_LINK} target="_blank" rel="noopener noreferrer" className="navbar__login" aria-label="Login (opens in a new tab)"><User size={18} aria-hidden="true" /> Login ↗</a>
+                  <a href={HEADER_LOGIN_LINK} target="_blank" rel="noopener noreferrer" className="navbar__login" aria-label="Login (opens in a new tab)"><User size={18} aria-hidden="true" /> Login ↗</a>
                   <Link to="/contact-us" className="btn btn--outline">Book a Demo</Link>
                   <GoogleRating />
                 </div>
@@ -187,7 +187,7 @@ export default function Header() {
                   <CloudMark />
                   Online Billing Software
                 </span>
-                <a href={LOGIN_LINK} target="_blank" rel="noopener noreferrer" className="navbar__login" aria-label="Login (opens in a new tab)">
+                <a href={HEADER_LOGIN_LINK} target="_blank" rel="noopener noreferrer" className="navbar__login" aria-label="Login (opens in a new tab)">
                   <User size={21} strokeWidth={2} aria-hidden="true" />
                   <span>Login ↗</span>
                 </a>

@@ -1,8 +1,9 @@
 import Seo from '../components/Seo'
+import Footer from '../components/Footer'
 import '../styles/online-coming-soon.css'
 
 export default function OnlineComingSoon() {
-  return <>
+  return <div className="site-layout">
     <Seo
       title="Angadi 360 Online — Coming Soon"
       description="Angadi 360 Online is coming soon. Available in just a few days!"
@@ -23,5 +24,6 @@ export default function OnlineComingSoon() {
         <figcaption>Preview of Angadi 360 Online</figcaption>
       </figure>
     </main>
-  </>
+    <Footer />
+  </div>
 }

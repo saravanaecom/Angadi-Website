@@ -28,7 +28,7 @@ export default function Layout() {
   const { pathname } = useLocation()
   const currentPath = pathname.replace(/\/+$/, '') || '/'
   return (
-    <div>
+    <div className="site-layout">
       {OFFER_PAGES.has(currentPath) && <HomeLaunchOffers key={currentPath} />}
       <ScrollOnNavigate />
       <a href="#main" className="skip-link">Skip to content</a>
@@ -36,8 +36,8 @@ export default function Layout() {
       <main id="main" tabIndex={-1}>
         <Outlet />
       </main>
-      <Footer />
       <FloatingContact />
+      <Footer />
     </div>
   )
 }
